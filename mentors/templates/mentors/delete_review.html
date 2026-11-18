@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Review | Lingua AI</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --ink: #15202b;
+            --muted: #5b6776;
+            --line: #e3e7ec;
+            --bg: #f6f7f9;
+            --brand: #1b4b8f;
+            --brand-dark: #123660;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            background: var(--bg);
+            color: var(--ink);
+            font-family: "Figtree", sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .site-nav {
+            background: white;
+            border-bottom: 1px solid var(--line);
+            padding: 14px 0;
+        }
+
+        .brand {
+            color: var(--brand-dark);
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 1.5rem;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .brand-mark {
+            background: var(--brand);
+            color: white;
+            padding: 7px 10px;
+            border-radius: 8px;
+            margin-right: 7px;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 15px;
+        }
+
+        .delete-card {
+            width: 100%;
+            max-width: 530px;
+            background: white;
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 35px;
+            text-align: center;
+            box-shadow: 0 4px 14px rgba(21,32,43,.04);
+        }
+
+        .delete-icon {
+            width: 65px;
+            height: 65px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            background: #fff0f0;
+            color: #dc3545;
+            border-radius: 15px;
+            font-size: 1.8rem;
+        }
+
+        h1 {
+            font-family: "Fraunces", Georgia, serif;
+            font-size: 1.9rem;
+        }
+
+        .muted { color: var(--muted); }
+
+        .btn {
+            border-radius: 8px;
+            padding: 10px 17px;
+            font-weight: 600;
+        }
+
+        .site-footer {
+            background: white;
+            border-top: 1px solid var(--line);
+            padding: 18px 0;
+            color: var(--muted);
+        }
+    </style>
+</head>
+
+<body>
+
+<nav class="site-nav">
+    <div class="container d-flex justify-content-between align-items-center">
+        <a href="{% url 'home' %}" class="brand">
+            <span class="brand-mark"><i class="bi bi-translate"></i></span>
+            Lingua AI
+        </a>
+
+        <a href="{% url 'student_course_detail' review.course.id %}"
+           class="btn btn-outline-secondary btn-sm">
+            <i class="bi bi-arrow-left me-1"></i> Back to Course
+        </a>
+    </div>
+</nav>
+
+<main class="container">
+
+    <div class="delete-card">
+
+        <div class="delete-icon">
+            <i class="bi bi-trash"></i>
+        </div>
+
+        <h1>Delete Your Review?</h1>
+
+        <p class="muted mt-3">
+            Are you sure you want to delete your review for
+            <strong>{{ review.course.title }}</strong>?
+        </p>
+
+        <div class="bg-light rounded-3 p-3 my-4 text-start">
+            <div class="mb-2">
+                <strong>Your rating:</strong>
+                <span class="text-warning">
+                    {{ review.rating }} / 5 ★
+                </span>
+            </div>
+
+            <strong>Your comment:</strong>
+            <p class="mb-0 mt-1">
+                {{ review.comment|default:"No written comment." }}
+            </p>
+        </div>
+
+        <p class="text-danger small">
+            This action cannot be undone.
+        </p>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <div class="d-flex justify-content-center flex-wrap gap-2">
+
+                <button type="submit" class="btn btn-danger">
+                    <i class="bi bi-trash me-1"></i>
+                    Yes, Delete Review
+                </button>
+
+                <a href="{% url 'student_course_detail' review.course.id %}"
+                   class="btn btn-outline-secondary">
+                    Cancel
+                </a>
+
+            </div>
+        </form>
+
+    </div>
+
+</main>
+
+<footer class="site-footer">
+    <div class="container">
+        © 2026 Lingua AI. All rights reserved.
+    </div>
+</footer>
+
+</body>
+</html>

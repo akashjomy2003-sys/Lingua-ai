@@ -1,0 +1,8 @@
+
+Django==5.2.17
+google-genai
+python-dotenv
+psycopg[binary]
+dj-database-url
+whitenoise
+gunicorn

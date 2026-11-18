@@ -1,0 +1,63 @@
+{% extends 'learn/base.html' %}
+
+{% block title %}
+Choose Language - Lingua AI
+{% endblock %}
+
+
+{% block content %}
+
+<h1>Learn a Language</h1>
+
+<p>
+    Choose a language you want to learn.
+</p>
+
+
+<div style="
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+">
+
+    {% for language in languages %}
+
+        <div class="card">
+
+            <h2>{{ language.name }}</h2>
+
+            <p style="font-size: 20px;">
+                {{ language.native_name }}
+            </p>
+
+            <p>
+                Language code: {{ language.code }}
+            </p>
+
+            <a
+                href="{% url 'language_detail' language.id %}"
+                class="btn btn-primary"
+            >
+                Start Learning
+            </a>
+
+        </div>
+
+    {% empty %}
+
+        <div class="card">
+
+            <h2>No languages available</h2>
+
+            <p>
+                Please add languages from the Django Admin.
+            </p>
+
+        </div>
+
+    {% endfor %}
+
+</div>
+
+{% endblock %}

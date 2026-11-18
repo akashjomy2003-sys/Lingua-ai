@@ -1,0 +1,73 @@
+{% extends 'learn/base.html' %}
+
+{% block title %}
+{{ lesson.title }} - Lingua AI
+{% endblock %}
+
+
+{% block content %}
+
+<div class="card">
+
+    <p style="
+        color: #2563eb;
+        font-weight: bold;
+    ">
+        {{ lesson.level.language.name }}
+        ·
+        {{ lesson.level.code }}
+        ·
+        Lesson {{ lesson.order }}
+    </p>
+
+
+    <h1>
+        {{ lesson.title }}
+    </h1>
+
+
+    <p style="
+        color: #666;
+        font-size: 18px;
+    ">
+        {{ lesson.description }}
+    </p>
+
+
+    <hr style="margin: 25px 0;">
+
+
+    <h2>Lesson Content</h2>
+
+    <div style="
+        line-height: 1.8;
+        font-size: 17px;
+        white-space: pre-line;
+    ">
+        {{ lesson.content }}
+    </div>
+
+    <div style="margin-top: 30px;">
+
+    <a
+        href="{% url 'exercise_page' lesson.id %}"
+        class="btn btn-primary"
+    >
+        Start Practice
+    </a>
+
+    </div>
+    <div style="margin-top: 35px;">
+
+        <a
+            href="{% url 'lesson_list' lesson.level.id %}"
+            class="btn btn-secondary"
+        >
+            ← Back to Lessons
+        </a>
+
+    </div>
+
+</div>
+
+{% endblock %}

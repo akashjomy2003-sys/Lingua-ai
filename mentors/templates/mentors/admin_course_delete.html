@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Delete Course | Lingua AI</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f4f6fb;
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        .sidebar {
+            width: 250px;
+            min-height: 100vh;
+            position: fixed;
+            background: #172554;
+            color: white;
+            padding: 28px 18px;
+        }
+
+        .sidebar h4 {
+            font-weight: 700;
+            margin-bottom: 40px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: #cbd5e1;
+            text-decoration: none;
+            padding: 13px 15px;
+            border-radius: 9px;
+            margin-bottom: 8px;
+        }
+
+        .sidebar a:hover,
+        .sidebar a.active {
+            background: #263b79;
+            color: white;
+        }
+
+        .main-content {
+            margin-left: 250px;
+            padding: 35px;
+        }
+
+        .confirmation-card {
+            background: white;
+            padding: 35px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,.04);
+            max-width: 700px;
+            margin: 40px auto;
+        }
+
+        .warning-icon {
+            width: 65px;
+            height: 65px;
+            border-radius: 15px;
+            background: #fee2e2;
+            color: #dc2626;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            margin-bottom: 22px;
+        }
+
+        .course-info {
+            background: #f8f9fc;
+            padding: 18px;
+            border-radius: 10px;
+            margin: 22px 0;
+        }
+
+        .btn-danger-custom {
+            background: #dc2626;
+            color: white;
+            border: none;
+            padding: 11px 22px;
+            border-radius: 8px;
+            font-weight: 600;
+        }
+
+        .btn-danger-custom:hover {
+            background: #b91c1c;
+            color: white;
+        }
+
+        .btn-secondary-custom {
+            background: #e9edf5;
+            color: #334155;
+            padding: 11px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        @media(max-width: 768px) {
+            .sidebar {
+                width: 100%;
+                min-height: auto;
+                position: relative;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+    <h4>
+        <i class="bi bi-translate me-2"></i>
+        Lingua AI
+    </h4>
+
+    <a href="{% url 'admin_dashboard' %}">
+        <i class="bi bi-grid me-2"></i>
+        Dashboard
+    </a>
+
+    <a href="{% url 'admin_course_management' %}" class="active">
+        <i class="bi bi-journal-bookmark me-2"></i>
+        Mentor Courses
+    </a>
+
+    <a href="{% url 'manage_admins' %}">
+        <i class="bi bi-people me-2"></i>
+        Manage Admins
+    </a>
+
+    <hr>
+
+    <a href="{% url 'logout' %}">
+        <i class="bi bi-box-arrow-left me-2"></i>
+        Logout
+    </a>
+
+</aside>
+
+<main class="main-content">
+
+    <div class="confirmation-card">
+
+        <div class="warning-icon">
+            <i class="bi bi-trash"></i>
+        </div>
+
+        <h3 class="fw-bold mb-2">
+            Delete Course?
+        </h3>
+
+        <p class="text-muted">
+            Are you sure you want to permanently delete this course?
+            This action cannot be undone.
+        </p>
+
+        <div class="course-info">
+
+            <h5 class="fw-bold mb-2">
+                {{ course.title }}
+            </h5>
+
+            <p class="text-muted mb-1">
+                <strong>Mentor:</strong>
+                {{ course.mentor.username }}
+            </p>
+
+            <p class="text-muted mb-1">
+                <strong>Language:</strong>
+                {{ course.language.name }}
+            </p>
+
+            <p class="text-muted mb-0">
+                <strong>Level:</strong>
+                {{ course.level.code }}
+            </p>
+
+        </div>
+
+        <div class="alert alert-danger">
+
+            <i class="bi bi-exclamation-triangle me-1"></i>
+
+            Deleting this course will also permanently delete all its
+            sections and course lessons.
+
+        </div>
+
+        <form method="POST">
+
+            {% csrf_token %}
+
+            <div class="d-flex gap-3 flex-wrap mt-4">
+
+                <button type="submit" class="btn-danger-custom">
+
+                    <i class="bi bi-trash me-1"></i>
+                    Yes, Delete Course
+
+                </button>
+
+                <a href="{% url 'admin_course_management' %}"
+                   class="btn-secondary-custom">
+
+                    Cancel
+
+                </a>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</main>
+
+</body>
+</html>

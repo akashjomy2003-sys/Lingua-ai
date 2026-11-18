@@ -1,0 +1,149 @@
+{% extends 'learn/base.html' %}
+
+{% block title %}
+My Learning Progress - Lingua AI
+{% endblock %}
+
+{% block content %}
+
+<style>
+    progress.bar {
+        display: block;
+        width: 100%;
+        height: 8px;
+        border: 0;
+        border-radius: 999px;
+        overflow: hidden;
+        appearance: none;
+        -webkit-appearance: none;
+        background: var(--brand-tint);
+        color: var(--brand);
+    }
+    progress.bar::-webkit-progress-bar { background: var(--brand-tint); }
+    progress.bar::-webkit-progress-value { background: var(--brand); border-radius: 999px; }
+    progress.bar::-moz-progress-bar { background: var(--brand); border-radius: 999px; }
+
+    progress.bar-lg { height: 14px; }
+
+    progress.bar-light,
+    progress.bar-light::-webkit-progress-bar { background: rgba(255, 255, 255, 0.18); }
+    progress.bar-light::-webkit-progress-value { background: var(--accent); }
+    progress.bar-light::-moz-progress-bar { background: var(--accent); }
+</style>
+
+<div class="page-header">
+
+    <h1>My Learning Progress</h1>
+
+    <p>
+        Track your lessons and practice performance.
+    </p>
+
+</div>
+
+
+<div class="hero mb-4">
+
+    <div class="row g-4 align-items-center">
+
+        <div class="col-md-5">
+            <div class="hero-panel">
+                <div class="label">Overall Progress</div>
+                <h2 style="font-size: 3rem;">{{ overall_percentage }}%</h2>
+                <span class="tag">
+                    {{ completed_lessons }} of {{ total_lessons }} lessons completed
+                </span>
+            </div>
+        </div>
+
+        <div class="col-md-7">
+            <h2 class="text-white mb-3" style="font-size: 1.6rem;">Keep going!</h2>
+
+            <progress class="bar bar-lg bar-light" value="{{ overall_percentage }}" max="100"></progress>
+        </div>
+
+    </div>
+
+</div>
+
+
+<h2 class="section-title">Lessons</h2>
+
+{% for item in lesson_data %}
+
+<div class="card-x mb-3">
+
+    <div class="d-flex flex-wrap justify-content-between align-items-start gap-2 mb-2">
+
+        <div>
+            <span class="tag mb-2">
+                {{ item.lesson.level.language.name }}
+                ·
+                {{ item.lesson.level.code }}
+            </span>
+
+            <h3 class="mb-0 mt-2" style="font-size: 1.25rem;">
+                {{ item.lesson.title }}
+            </h3>
+        </div>
+
+        <div>
+            {% if item.progress %}
+
+                {% if item.progress.completed %}
+                    <span class="tag" style="background: #e3f4ea; color: #1d6b43;">
+                        <i class="bi bi-check-circle-fill me-1"></i> Completed
+                    </span>
+                {% endif %}
+
+            {% else %}
+
+                <span class="tag" style="background: #eef0f3; color: var(--muted);">
+                    Not started
+                </span>
+
+            {% endif %}
+        </div>
+
+    </div>
+
+
+    {% if item.progress %}
+
+        <div class="row g-3 mt-1 align-items-center">
+
+            <div class="col-md-3">
+                <div class="text-muted" style="font-size: 0.85rem;">Score</div>
+                <div class="fw-bold" style="font-size: 1.15rem;">
+                    {{ item.progress.score }}
+                    /
+                    {{ item.progress.total_questions }}
+                </div>
+            </div>
+
+            <div class="col-md-9">
+                <div class="d-flex justify-content-between text-muted" style="font-size: 0.85rem;">
+                    <span>Accuracy</span>
+                    <span class="fw-bold" style="color: var(--ink);">{{ item.percentage }}%</span>
+                </div>
+                <progress class="bar mt-1" value="{{ item.percentage }}" max="100"></progress>
+            </div>
+
+        </div>
+
+    {% endif %}
+
+</div>
+
+{% empty %}
+
+<div class="card-x text-center py-5">
+    <div style="width: 56px; height: 56px; border-radius: 50%; background: var(--brand-tint); color: var(--brand); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin: 0 auto 1rem;">
+        <i class="bi bi-inbox"></i>
+    </div>
+    <h3 class="mb-0">No lessons available</h3>
+</div>
+
+{% endfor %}
+
+{% endblock %}

@@ -1,0 +1,76 @@
+{% extends 'learn/base.html' %}
+
+{% block title %}
+{{ language.name }} - Lingua AI
+{% endblock %}
+
+
+{% block content %}
+
+<div class="page-header text-center">
+
+    <span class="tag mb-3">{{ language.native_name }}</span>
+
+    <h1>Learn {{ language.name }}</h1>
+
+    <p class="mx-auto">
+        Choose your learning level to continue.
+    </p>
+
+</div>
+
+
+<div class="row g-3">
+
+    {% for level in levels %}
+
+        <div class="col-md-6 col-lg-4">
+            <div class="tile d-flex flex-column">
+
+                <div class="tile-icon fw-bold" style="width: 56px; height: 56px; border-radius: 50%; font-size: 1.1rem;">
+                    {{ level.code }}
+                </div>
+
+                <h3>{{ level.name }}</h3>
+
+                <p style="min-height: 45px;">
+                    {{ level.description }}
+                </p>
+
+                <div class="mt-auto">
+                    <a href="{% url 'lesson_list' level.id %}" class="btn btn-primary">
+                        Start Level <i class="bi bi-arrow-right ms-1"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+    {% empty %}
+
+        <div class="col-12">
+            <div class="card-x text-center py-5">
+                <div class="tile-icon mx-auto" style="width: 56px; height: 56px; border-radius: 50%; background: var(--brand-tint); color: var(--brand); display: flex; align-items: center; justify-content: center; font-size: 1.5rem; margin-bottom: 1rem;">
+                    <i class="bi bi-inbox"></i>
+                </div>
+                <h3>No levels available</h3>
+                <p class="mx-auto text-muted mb-0">
+                    No learning levels have been added yet.
+                </p>
+            </div>
+        </div>
+
+    {% endfor %}
+
+</div>
+
+
+<div class="mt-4">
+
+    <a href="{% url 'languages' %}" class="btn btn-outline-primary">
+        <i class="bi bi-arrow-left me-1"></i> Back to Languages
+    </a>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Section | Lingua AI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        /* ===== Lingua AI design tokens ===== */
+        :root {
+            --ink: #15202b;
+            --muted: #5b6776;
+            --line: #e3e7ec;
+            --bg: #f6f7f9;
+            --surface: #ffffff;
+            --brand: #1b4b8f;
+            --brand-dark: #123660;
+            --brand-tint: #eaf0f8;
+            --accent: #e8a33d;
+            --radius: 12px;
+            --shadow: 0 1px 2px rgba(21, 32, 43, 0.06), 0 4px 14px rgba(21, 32, 43, 0.04);
+            --font-body: "Figtree", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+            --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+            --bs-primary: #1b4b8f;
+            --bs-primary-rgb: 27, 75, 143;
+            --bs-link-color: #1b4b8f;
+            --bs-link-hover-color: #123660;
+            --bs-body-font-family: var(--font-body);
+            --bs-body-color: var(--ink);
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--ink);
+            font-family: var(--font-body);
+            font-size: 16px;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main.page { flex: 1 0 auto; padding-top: 32px; padding-bottom: 24px; }
+        h1, h2 { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.01em; color: var(--ink); }
+        p { max-width: 68ch; }
+
+        a:focus-visible, .btn:focus-visible {
+            outline: 3px solid rgba(27, 75, 143, 0.35);
+            outline-offset: 2px;
+        }
+
+        /* ===== Buttons ===== */
+        .btn { font-weight: 600; border-radius: 8px; padding: 0.55rem 1.1rem; }
+        .btn-sm { padding: 0.35rem 0.8rem; }
+        .btn-primary {
+            --bs-btn-bg: var(--brand);
+            --bs-btn-border-color: var(--brand);
+            --bs-btn-hover-bg: var(--brand-dark);
+            --bs-btn-hover-border-color: var(--brand-dark);
+            --bs-btn-active-bg: var(--brand-dark);
+            --bs-btn-active-border-color: var(--brand-dark);
+        }
+        .btn-outline-primary {
+            --bs-btn-color: var(--brand);
+            --bs-btn-border-color: var(--brand);
+            --bs-btn-hover-bg: var(--brand);
+            --bs-btn-hover-border-color: var(--brand);
+        }
+
+        /* ===== Navbar ===== */
+        .site-nav {
+            background: var(--surface);
+            border-bottom: 1px solid var(--line);
+            padding: 0.7rem 0;
+        }
+        .site-nav .brand {
+            font-family: var(--font-display);
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--brand-dark);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+        .brand-mark {
+            width: 32px; height: 32px;
+            border-radius: 8px;
+            background: var(--brand);
+            color: #fff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+        }
+
+        /* ===== Page header + card ===== */
+        .form-shell { max-width: 760px; margin: 0 auto; }
+        .page-header { margin-bottom: 1.5rem; }
+        .page-header h1 { font-size: 2rem; margin-bottom: 0.4rem; }
+        .page-header p { color: var(--muted); margin: 0; }
+
+        .course-chip {
+            display: inline-block;
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 0.2rem 0.7rem;
+            border-radius: 999px;
+            background: var(--brand-tint);
+            color: var(--brand-dark);
+            margin-bottom: 0.6rem;
+        }
+
+        .card-x {
+            background: var(--surface);
+            border: 1px solid var(--line);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+            padding: 2rem;
+        }
+
+        /* ===== Form styling (styles Django-rendered widgets directly) ===== */
+        .form-label { font-weight: 600; font-size: 0.93rem; margin-bottom: 0.4rem; }
+
+        .field-group input[type="text"],
+        .field-group input[type="email"],
+        .field-group input[type="number"],
+        .field-group input[type="url"],
+        .field-group select,
+        .field-group textarea {
+            display: block;
+            width: 100%;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            color: var(--ink);
+            background: #fff;
+            border: 1px solid #cfd6de;
+            border-radius: 8px;
+            padding: 0.6rem 0.8rem;
+            transition: border-color 0.15s ease, box-shadow 0.15s ease;
+        }
+        .field-group textarea { min-height: 120px; resize: vertical; }
+        .field-group input:focus,
+        .field-group select:focus,
+        .field-group textarea:focus {
+            outline: none;
+            border-color: var(--brand);
+            box-shadow: 0 0 0 3px rgba(27, 75, 143, 0.15);
+        }
+
+        .help-text { font-size: 0.85rem; color: var(--muted); margin-top: 0.4rem; }
+
+        /* Django's {{ field.errors }} renders <ul class="errorlist"> */
+        .errorlist {
+            list-style: none;
+            padding: 0;
+            margin: 0.4rem 0 0;
+            color: #b42318;
+            font-size: 0.875rem;
+        }
+
+        .error-box {
+            background: #fef3f2;
+            border: 1px solid #fecdca;
+            color: #b42318;
+            border-radius: 10px;
+            padding: 0.85rem 1rem;
+            margin-bottom: 1.25rem;
+        }
+        .error-box .errorlist { margin: 0; font-size: 1rem; }
+
+        .publish-row {
+            display: flex;
+            align-items: center;
+            gap: 0.7rem;
+            background: var(--brand-tint);
+            border: 1px solid #d3e0f1;
+            border-radius: 10px;
+            padding: 0.9rem 1rem;
+        }
+        .publish-row input[type="checkbox"] {
+            width: 1.15rem; height: 1.15rem;
+            accent-color: var(--brand);
+            margin: 0;
+            flex-shrink: 0;
+        }
+        .publish-row label { margin: 0; font-weight: 600; cursor: pointer; }
+
+        .form-actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+            border-top: 1px solid var(--line);
+            margin-top: 1.75rem;
+            padding-top: 1.5rem;
+        }
+
+        .back-link { color: var(--muted); font-weight: 600; text-decoration: none; }
+        .back-link:hover { color: var(--brand-dark); text-decoration: underline; }
+
+        /* ===== Footer ===== */
+        .site-footer {
+            flex-shrink: 0;
+            background: var(--surface);
+            border-top: 1px solid var(--line);
+            padding: 1.5rem 0;
+            color: var(--muted);
+            font-size: 0.93rem;
+        }
+
+        @media (max-width: 575px) {
+            main.page { padding-top: 20px; }
+            .card-x { padding: 1.4rem; }
+            .page-header h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar site-nav">
+    <div class="container">
+        <a class="brand" href="{% url 'mentor_home' %}">
+            <span class="brand-mark"><i class="bi bi-translate"></i></span>
+            Lingua AI
+        </a>
+
+        <a href="{% url 'logout' %}" class="btn btn-outline-primary btn-sm">
+            <i class="bi bi-box-arrow-right me-1"></i> Logout
+        </a>
+    </div>
+</nav>
+
+
+<main class="page">
+    <div class="container">
+        <div class="form-shell">
+
+            <div class="page-header">
+                <span class="course-chip">
+                    <i class="bi bi-journal-bookmark me-1"></i> {{ course.title }}
+                </span>
+                <h1>Add Course Section</h1>
+                <p>Create a new section for your students.</p>
+            </div>
+
+            <div class="card-x">
+
+                <form method="POST">
+                    {% csrf_token %}
+
+                    <!-- FORM ERRORS -->
+                    {% if form.non_field_errors %}
+                        <div class="error-box">
+                            {{ form.non_field_errors }}
+                        </div>
+                    {% endif %}
+
+                    <!-- TITLE -->
+                    <div class="mb-4 field-group">
+                        <label for="{{ form.title.id_for_label }}" class="form-label">
+                            Section Title
+                        </label>
+                        {{ form.title }}
+                        {% if form.title.errors %}
+                            {{ form.title.errors }}
+                        {% endif %}
+                        <div class="help-text">Example: Greetings and Introductions</div>
+                    </div>
+
+                    <!-- DESCRIPTION -->
+                    <div class="mb-4 field-group">
+                        <label for="{{ form.description.id_for_label }}" class="form-label">
+                            Description
+                        </label>
+                        {{ form.description }}
+                        {% if form.description.errors %}
+                            {{ form.description.errors }}
+                        {% endif %}
+                        <div class="help-text">
+                            Briefly explain what students will learn in this section.
+                        </div>
+                    </div>
+
+                    <!-- ORDER -->
+                    <div class="mb-4 field-group">
+                        <label for="{{ form.order.id_for_label }}" class="form-label">
+                            Section Order
+                        </label>
+                        {{ form.order }}
+                        {% if form.order.errors %}
+                            {{ form.order.errors }}
+                        {% endif %}
+                        <div class="help-text">
+                            Example: 1 for the first section, 2 for the second section.
+                        </div>
+                    </div>
+
+                    <!-- PUBLISH -->
+                    <div class="publish-row">
+                        {{ form.is_published }}
+                        <label for="{{ form.is_published.id_for_label }}">
+                            Publish this section
+                        </label>
+                    </div>
+
+                    <!-- BUTTONS -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            <i class="bi bi-plus-lg me-1"></i> Create Section
+                        </button>
+
+                        <a href="{% url 'manage_course' course.id %}" class="btn btn-outline-primary">
+                            Cancel
+                        </a>
+                    </div>
+
+                </form>
+
+            </div>
+
+            <!-- BACK -->
+            <div class="text-center mt-4">
+                <a href="{% url 'manage_course' course.id %}" class="back-link">
+                    <i class="bi bi-arrow-left me-1"></i> Back to Course
+                </a>
+            </div>
+
+        </div>
+    </div>
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+    <div class="container">
+        © 2026 Lingua AI — Mentor Portal
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

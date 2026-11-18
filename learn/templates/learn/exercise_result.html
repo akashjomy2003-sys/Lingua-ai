@@ -1,0 +1,89 @@
+{% extends 'learn/base.html' %}
+
+{% block title %}
+Practice Result - Lingua AI
+{% endblock %}
+
+{% block content %}
+
+<div class="card">
+
+    <h1>Practice Complete 🎉</h1>
+
+    <h2>
+        Score: {{ score }} / {{ total }}
+    </h2>
+
+</div>
+
+
+{% for result in results %}
+
+    <div class="card" style="margin-top: 20px;">
+
+        <p style="color:#2563eb; font-weight:bold;">
+            Question {{ result.exercise.order }}
+        </p>
+
+        <h2>
+            {{ result.exercise.question }}
+        </h2>
+
+
+        {% if result.is_correct %}
+
+            <p style="color:green; font-weight:bold;">
+                ✓ Correct
+            </p>
+
+        {% else %}
+
+            <p style="color:red; font-weight:bold;">
+                ✗ Incorrect
+            </p>
+
+            <p>
+                <strong>Your answer:</strong>
+                {{ result.user_answer|default:"No answer" }}
+            </p>
+
+            <p>
+                <strong>Correct answer:</strong>
+                {{ result.exercise.correct_answer }}
+            </p>
+
+        {% endif %}
+
+
+        {% if result.exercise.explanation %}
+
+            <p style="color:#666;">
+                {{ result.exercise.explanation }}
+            </p>
+
+        {% endif %}
+
+    </div>
+
+{% endfor %}
+
+
+<div style="margin-top:30px;">
+
+    <a
+        href="{% url 'exercise_page' lesson.id %}"
+        class="btn btn-primary"
+    >
+        Try Again
+    </a>
+
+    <a
+        href="{% url 'lesson_list' lesson.level.id %}"
+        class="btn btn-secondary"
+    >
+        Back to Lessons
+    </a>
+
+</div>
+
+{% endblock %}

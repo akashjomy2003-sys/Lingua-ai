@@ -1,0 +1,734 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews Management | Lingua AI</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background: #f4f6fb;
+            font-family: Arial, sans-serif;
+            color: #172554;
+        }
+
+        .sidebar {
+            width: 250px;
+            height: 100vh;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: #172554;
+            color: white;
+            padding: 28px 18px;
+            overflow-y: auto;
+        }
+
+        .sidebar h4 {
+            font-weight: 700;
+            margin-bottom: 40px;
+        }
+
+        .sidebar a {
+            display: block;
+            color: #cbd5e1;
+            text-decoration: none;
+            padding: 13px 15px;
+            border-radius: 9px;
+            margin-bottom: 8px;
+            transition: .2s;
+        }
+
+        .sidebar a:hover,
+        .sidebar a.active {
+            background: #263b79;
+            color: white;
+        }
+
+        .main-content {
+            margin-left: 250px;
+            padding: 35px;
+            min-height: 100vh;
+        }
+
+        .page-heading {
+            margin-bottom: 28px;
+        }
+
+        .page-heading h2 {
+            font-weight: 700;
+        }
+
+        .page-heading p {
+            color: #64748b;
+            margin-top: 5px;
+        }
+
+        .stat-card,
+        .content-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 18px rgba(0,0,0,.035);
+        }
+
+        .stat-card {
+            padding: 22px;
+            height: 100%;
+        }
+
+        .stat-icon {
+            width: 46px;
+            height: 46px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #e8edff;
+            color: #172554;
+            border-radius: 12px;
+            font-size: 21px;
+            margin-bottom: 15px;
+        }
+
+        .stat-card h3 {
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .stat-card p {
+            color: #64748b;
+            margin: 0;
+            font-size: 14px;
+        }
+
+        .content-card {
+            padding: 25px;
+        }
+
+        .form-control,
+        .form-select {
+            padding: 11px 13px;
+            border: 1px solid #e2e8f0;
+            border-radius: 9px;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: #647de5;
+            box-shadow: 0 0 0 3px rgba(100,125,229,.12);
+        }
+
+        .btn-primary {
+            background: #172554;
+            border: none;
+            padding: 11px 20px;
+            border-radius: 9px;
+        }
+
+        .btn-primary:hover {
+            background: #263b79;
+        }
+
+        .btn-reset {
+            background: #eef2f7;
+            color: #334155;
+            border: none;
+            padding: 11px 14px;
+            border-radius: 9px;
+            text-decoration: none;
+        }
+
+        .table {
+            vertical-align: middle;
+            margin-bottom: 0;
+        }
+
+        .table thead th {
+            color: #64748b;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            padding: 15px 12px;
+            white-space: nowrap;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .table tbody td {
+            padding: 17px 12px;
+            border-bottom: 1px solid #f1f5f9;
+            font-size: 14px;
+        }
+
+        .student-avatar {
+            width: 38px;
+            height: 38px;
+            background: #e8edff;
+            color: #172554;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            margin-right: 8px;
+        }
+
+        .approved-badge,
+        .pending-badge {
+            display: inline-block;
+            padding: 6px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .approved-badge {
+            background: #dcfce7;
+            color: #166534;
+        }
+
+        .pending-badge {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .stars {
+            color: #e9a008;
+            white-space: nowrap;
+            letter-spacing: 1px;
+        }
+
+        .action-form {
+            display: inline-block;
+            margin: 2px;
+        }
+
+        .btn-action {
+            border: 1px solid #e2e8f0;
+            background: white;
+            padding: 7px 10px;
+            border-radius: 7px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .btn-approve {
+            color: #166534;
+        }
+
+        .btn-reject {
+            color: #b91c1c;
+        }
+
+        .btn-action:hover {
+            background: #f1f5f9;
+        }
+
+        .comment-text {
+            max-width: 250px;
+            color: #475569;
+            overflow-wrap: anywhere;
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 45px 15px;
+            color: #64748b;
+        }
+
+        .empty-state i {
+            font-size: 38px;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        @media(max-width: 768px) {
+            .sidebar {
+                width: 100%;
+                height: auto;
+                position: relative;
+            }
+
+            .main-content {
+                margin-left: 0;
+                padding: 20px;
+            }
+        }
+
+/* ===== Improved Admin Sidebar ===== */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #172554;
+    color: #fff;
+    padding: 28px 17px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: #52618a #172554;
+    z-index: 1000;
+}
+
+.sidebar .brand {
+    display: flex;
+    align-items: center;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin: 0 8px 42px;
+    white-space: nowrap;
+}
+
+.sidebar .brand i {
+    font-size: 25px;
+}
+
+.sidebar .menu-label {
+    display: block;
+    color: #91a4d2;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin: 24px 12px 12px;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 45px;
+    color: #cbd5e1;
+    text-decoration: none;
+    padding: 11px 13px;
+    border-radius: 9px;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.4;
+    transition: background .2s ease, color .2s ease;
+}
+
+.sidebar a i {
+    flex-shrink: 0;
+    font-size: 17px;
+    width: 19px;
+    text-align: center;
+}
+
+.sidebar a:hover {
+    background: rgba(255,255,255,.09);
+    color: #fff;
+}
+
+.sidebar a.active {
+    background: #2b4381;
+    color: #fff;
+    font-weight: 600;
+    box-shadow: inset 3px 0 0 #91b4ff;
+}
+
+.sidebar hr {
+    border: 0;
+    border-top: 1px solid rgba(255,255,255,.18);
+    margin: 22px 5px;
+    opacity: 1;
+}
+
+@media(max-width: 768px) {
+    .sidebar {
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        position: relative;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+
+<aside class="sidebar">
+
+    <div class="brand">
+        <i class="bi bi-translate me-2"></i>
+        Lingua AI
+    </div>
+
+    <div class="menu-label">MAIN MENU</div>
+
+    <a href="{% url 'admin_dashboard' %}">
+        <i class="bi bi-grid"></i> Dashboard
+    </a>
+
+    <div class="menu-label">ADMINISTRATION</div>
+
+    <a href="{% url 'users_management' %}" >
+        <i class="bi bi-people"></i> Users
+    </a>
+
+    <a href="{% url 'admin_mentor_management' %}">
+        <i class="bi bi-person-video3"></i> Mentors
+    </a>
+
+    <a href="{% url 'admin_language_management' %}">
+        <i class="bi bi-translate"></i> Language Management
+    </a>
+
+    <a href="{% url 'admin_course_management' %}">
+        <i class="bi bi-journal-bookmark"></i> Mentor Courses
+    </a>
+
+    <a href="{% url 'admin_reviews_management' %}" class="active">
+        <i class="bi bi-star"></i> Reviews
+    </a>
+
+    <hr>
+
+    <a href="{% url 'manage_admins' %}">
+        <i class="bi bi-shield-lock"></i> Manage Admins
+    </a>
+
+    <a href="{% url 'logout' %}">
+        <i class="bi bi-box-arrow-left"></i> Logout
+    </a>
+
+</aside>
+
+
+
+<!-- Main Content -->
+
+<main class="main-content">
+
+    <div class="page-heading">
+        <h2>Reviews Management</h2>
+        <p>View and manage student feedback across Lingua AI.</p>
+    </div>
+
+
+    <!-- Messages -->
+
+    {% if messages %}
+        {% for message in messages %}
+            <div class="alert alert-info alert-dismissible fade show">
+                {{ message }}
+                <button type="button" class="btn-close"
+                        data-bs-dismiss="alert"></button>
+            </div>
+        {% endfor %}
+    {% endif %}
+
+
+    <!-- Statistics -->
+
+    <div class="row g-3 mb-4">
+
+        <div class="col-6 col-xl-3">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="bi bi-chat-square-text"></i>
+                </div>
+                <h3>{{ total_reviews }}</h3>
+                <p>Total Reviews</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-xl-3">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="bi bi-patch-check"></i>
+                </div>
+                <h3>{{ approved_reviews }}</h3>
+                <p>Visible Reviews</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-xl-3">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="bi bi-hourglass-split"></i>
+                </div>
+                <h3>{{ pending_reviews }}</h3>
+                <p>Hidden Reviews</p>
+            </div>
+        </div>
+
+        <div class="col-6 col-xl-3">
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="bi bi-star-fill"></i>
+                </div>
+                <h3>{{ average_rating|floatformat:1 }} / 5</h3>
+                <p>Average Rating</p>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- Search and Filters -->
+
+    <div class="content-card mb-4">
+
+        <h5 class="fw-bold mb-3">
+            <i class="bi bi-funnel me-2"></i>
+            Search and Filters
+        </h5>
+
+        <form method="GET">
+
+            <div class="row g-3 align-items-end">
+
+                <div class="col-lg-5">
+                    <label class="form-label fw-semibold">
+                        Search Reviews
+                    </label>
+
+                    <input
+                        type="text"
+                        name="search"
+                        class="form-control"
+                        placeholder="Student, course or mentor..."
+                        value="{{ search_query }}"
+                    >
+                </div>
+
+
+                <div class="col-lg-3">
+    <label class="form-label fw-semibold">
+        Review Visibility
+    </label>
+
+    <select name="status" class="form-select">
+        <option value="">All Reviews</option>
+
+        <option value="approved"
+            {% if approval_status == 'approved' %}selected{% endif %}>
+            Visible
+        </option>
+
+        <option value="pending"
+            {% if approval_status == 'pending' %}selected{% endif %}>
+            Hidden
+        </option>
+    </select>
+</div>
+
+
+                <div class="col-lg-2">
+                    <label class="form-label fw-semibold">
+                        Rating
+                    </label>
+
+                    <select name="rating" class="form-select">
+
+                        <option value="">All Ratings</option>
+
+                        {% for value in "12345" %}
+                        <option value="{{ value }}"
+                            {% if rating_filter == value %}selected{% endif %}>
+                            {{ value }} Star{{ value|pluralize }}
+                        </option>
+                        {% endfor %}
+
+                    </select>
+                </div>
+
+
+                <div class="col-lg-2 d-flex gap-2">
+
+                    <button type="submit"
+                            class="btn btn-primary text-white flex-fill">
+                        <i class="bi bi-search"></i> Search
+                    </button>
+
+                    <a href="{% url 'admin_reviews_management' %}"
+                       class="btn-reset">
+                        <i class="bi bi-arrow-counterclockwise"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+
+    <!-- Reviews Table -->
+
+    <div class="content-card">
+
+        <div class="d-flex justify-content-between align-items-center mb-4">
+
+            <h5 class="fw-bold mb-0">
+                Student Reviews
+            </h5>
+
+            <span class="text-muted small">
+                {{ reviews|length }} result(s)
+            </span>
+
+        </div>
+
+
+        <div class="table-responsive">
+
+            <table class="table">
+
+                <thead>
+                    <tr>
+                        <th>Student</th>
+                        <th>Course</th>
+                        <th>Mentor</th>
+                        <th>Rating</th>
+                        <th>Comment</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+
+
+                <tbody>
+
+                    {% for review in reviews %}
+
+                    <tr>
+
+                        <td>
+                            <span class="student-avatar">
+                                {{ review.student.username|first|upper }}
+                            </span>
+                            <strong>{{ review.student.username }}</strong>
+                        </td>
+
+                        <td>{{ review.course.title }}</td>
+
+                        <td>{{ review.course.mentor.username }}</td>
+
+                        <td>
+                            <span class="stars">
+                                {% for star in "12345" %}
+                                    {% if forloop.counter <= review.rating %}
+                                        ★
+                                    {% else %}
+                                        <span class="text-secondary">☆</span>
+                                    {% endif %}
+                                {% endfor %}
+                            </span>
+                            <small class="text-muted">
+                                {{ review.rating }}/5
+                            </small>
+                        </td>
+
+                        <td>
+                            <div class="comment-text">
+                                {% if review.comment %}
+                                    {{ review.comment }}
+                                {% else %}
+                                    <span class="text-muted">No comment</span>
+                                {% endif %}
+                            </div>
+                        </td>
+
+                        <td>
+                            {{ review.created_at|date:"d M Y" }}
+                        </td>
+
+                        <td>
+    {% if review.is_approved %}
+        <span class="approved-badge">Visible</span>
+    {% else %}
+        <span class="pending-badge">Hidden</span>
+    {% endif %}
+</td>
+
+                        <td>
+    {% if review.is_approved %}
+
+        <form method="POST"
+              action="{% url 'admin_reject_review' review.id %}"
+              class="action-form"
+              onsubmit="return confirm('Hide this review?');">
+
+            {% csrf_token %}
+
+            <button type="submit" class="btn-action btn-reject">
+                <i class="bi bi-eye-slash"></i>
+                Hide Review
+            </button>
+
+        </form>
+
+    {% else %}
+
+        <form method="POST"
+              action="{% url 'admin_approve_review' review.id %}"
+              class="action-form"
+              onsubmit="return confirm('Restore this review?');">
+
+            {% csrf_token %}
+
+            <button type="submit" class="btn-action btn-approve">
+                <i class="bi bi-eye"></i>
+                Restore Review
+            </button>
+
+        </form>
+
+    {% endif %}
+</td>
+
+                    </tr>
+
+                    {% empty %}
+
+                    <tr>
+                        <td colspan="8">
+
+                            <div class="empty-state">
+                                <i class="bi bi-chat-square-text"></i>
+                                <h6>No Reviews Found</h6>
+                                <p class="mb-0">
+                                    No reviews match your search or filters.
+                                </p>
+                            </div>
+
+                        </td>
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</main>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
