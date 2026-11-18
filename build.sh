@@ -1,16 +1,15 @@
 ﻿#!/usr/bin/env bash
-# Render build script — runs on every deploy
-
+# Exit on error
 set -o errexit
 
+# Install dependencies
 pip install -r requirements.txt
 
-python manage.py collectstatic --noinput
+# Collect static files
+python manage.py collectstatic --no-input
 
+# Run database migrations on Render's PostgreSQL database
 python manage.py migrate
 
-# Load all local data (users, lessons, languages, etc.) if DB is empty
-python manage.py load_initial_data
-
-# If no users were loaded from fixture, create a superuser from env vars as fallback
-python manage.py create_superuser_if_none
+# Load your local data dump into Render's PostgreSQL database
+python manage.py loaddata data_dump.json
