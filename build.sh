@@ -9,5 +9,8 @@ python manage.py collectstatic --noinput
 
 python manage.py migrate
 
-# Create superuser from env vars if one doesn't exist yet (free plan - no shell access)
+# Load all local data (users, lessons, languages, etc.) if DB is empty
+python manage.py load_initial_data
+
+# If no users were loaded from fixture, create a superuser from env vars as fallback
 python manage.py create_superuser_if_none

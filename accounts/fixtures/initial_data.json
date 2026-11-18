@@ -1,0 +1,4449 @@
+[
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$N5lPliN8rGpPzc1BtfQACW$3VnRBo5tT/1SsKdUYCG9vejXmpNIZfZHKVhZ3d5cqHU=",
+    "last_login": "2026-11-18T09:07:07.500Z",
+    "is_superuser": true,
+    "username": "akash",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-09-23T10:14:33.100Z",
+    "email": "akash@gmail.com",
+    "role": "student",
+    "native_language": "English",
+    "learning_language": "French",
+    "learning_level": "A2",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$fsF9TSHzoCRK51rliPtLrJ$cu7s7qa0jJ1vUo4qKTPTQQ4UDmIantB3k6GaLbjv8rk=",
+    "last_login": "2026-09-23T10:48:01.487Z",
+    "is_superuser": false,
+    "username": "test",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-23T10:41:34.245Z",
+    "email": "test@gmail.com",
+    "role": "student",
+    "native_language": null,
+    "learning_language": null,
+    "learning_level": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$9BasfSpmDKDXf9sS0ZHwGY$bmjoP6KKtDUHwnfr6s035zzoyCWPryAUJLI49Pv/SbI=",
+    "last_login": "2026-11-18T09:06:55.987Z",
+    "is_superuser": false,
+    "username": "student1",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-23T11:26:18.489Z",
+    "email": "student1@gmail.com",
+    "role": "student",
+    "native_language": "English",
+    "learning_language": "French",
+    "learning_level": "A1",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$OzEzyHBEDbFUOqsrgO5Eh4$OvcitEYDWiBHaUbWCyoaJJYkywebG8bCeeSoL0nCVyY=",
+    "last_login": "2026-11-18T07:09:12.324Z",
+    "is_superuser": false,
+    "username": "mentor1",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-09-23T11:27:10.265Z",
+    "email": "mentor1@gmail.com",
+    "role": "mentor",
+    "native_language": "English",
+    "learning_language": "English",
+    "learning_level": "C2",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$aJOxGtHI2O2NiNiSpU2AAq$xoxA3r0mWDp7wvascNLPsaGtC3Akp3cVGOLkEWF44yw=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "student2",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T17:21:15.220Z",
+    "email": "student2@gmail.com",
+    "role": "student",
+    "native_language": null,
+    "learning_language": null,
+    "learning_level": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$FOkCMEH5HHRb2vNrs1JBOZ$BjET93C0MktUTUomHgKqJP6T+iOXT+wIReV765sI1TE=",
+    "last_login": "2026-11-12T09:44:00.852Z",
+    "is_superuser": false,
+    "username": "student3",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T17:26:58.212Z",
+    "email": "student3@gmail.com",
+    "role": "student",
+    "native_language": null,
+    "learning_language": null,
+    "learning_level": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$tZiZsDAex0JLpuaL5hJRNd$aLFcHB1oW4ZcmqDZbJF2igrxNbTR0heuG/PsX7t/Wsw=",
+    "last_login": "2026-11-12T09:43:49.064Z",
+    "is_superuser": false,
+    "username": "student4",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": false,
+    "date_joined": "2026-10-27T17:30:10.715Z",
+    "email": "student4@gmail.com",
+    "role": "student",
+    "native_language": "English",
+    "learning_language": "French",
+    "learning_level": "A1",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$K4EFEWuvTvlEb6HFQ4hSBc$20jr0HDn3rT6W7vv0tOHaWVtxvkCnDBGsliztEUk6sw=",
+    "last_login": "2026-11-12T09:54:28.182Z",
+    "is_superuser": false,
+    "username": "mentor2",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T17:32:44.448Z",
+    "email": "mentor2@gmail.com",
+    "role": "mentor",
+    "native_language": null,
+    "learning_language": null,
+    "learning_level": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$NE4n6L4oXX0ctvno1G62kp$fNLJUneLa3+mH9oVbpebwY7qPjSAw4oKzg4ovkvfiLg=",
+    "last_login": "2026-11-12T09:46:44.150Z",
+    "is_superuser": false,
+    "username": "mentor3",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-10-27T17:33:35.333Z",
+    "email": "mentor3@gmail.com",
+    "role": "mentor",
+    "native_language": null,
+    "learning_language": null,
+    "learning_level": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$XggZ97mfpACQxNu8L2ysT6$WobekZlhDDAkFq9QwqtPQ1LgH6PrXcwyJFZjEwMhVgE=",
+    "last_login": "2026-11-12T14:51:17.726Z",
+    "is_superuser": false,
+    "username": "admin1",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-02T11:55:59.086Z",
+    "email": "admin1@gmail.com",
+    "role": "admin",
+    "native_language": null,
+    "learning_language": null,
+    "learning_level": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "accounts.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$UWjDYr5rCJsh5y83KNTrym$f9hHINXMGfmtZuaVLw6dLey7JkZ4yNdZhwfjvNB/oWM=",
+    "last_login": "2026-11-12T14:53:56.670Z",
+    "is_superuser": false,
+    "username": "student5",
+    "first_name": "",
+    "last_name": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-12T12:15:40.927Z",
+    "email": "student5@gmail.com",
+    "role": "student",
+    "native_language": null,
+    "learning_language": null,
+    "learning_level": null,
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French A1 Practice",
+    "created_at": "2026-10-05T08:43:41.077Z",
+    "updated_at": "2026-10-05T08:43:41.077Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T08:53:45.619Z",
+    "updated_at": "2026-10-05T08:53:45.619Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T08:53:56.218Z",
+    "updated_at": "2026-10-05T08:53:56.218Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T09:55:08.815Z",
+    "updated_at": "2026-10-05T09:55:08.815Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T09:56:05.390Z",
+    "updated_at": "2026-10-05T09:56:05.390Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T09:56:20.781Z",
+    "updated_at": "2026-10-05T09:56:20.781Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T10:03:41.359Z",
+    "updated_at": "2026-10-05T10:03:41.359Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T10:03:47.090Z",
+    "updated_at": "2026-10-05T10:03:47.090Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T10:04:20.592Z",
+    "updated_at": "2026-10-05T10:04:20.592Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T10:24:09.699Z",
+    "updated_at": "2026-10-05T10:24:09.699Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T10:25:54.231Z",
+    "updated_at": "2026-10-05T10:25:54.231Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T10:57:30.961Z",
+    "updated_at": "2026-10-05T10:57:30.961Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T11:00:21.152Z",
+    "updated_at": "2026-10-05T11:00:21.152Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 14,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-05T11:02:35.258Z",
+    "updated_at": "2026-10-05T11:02:35.258Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 15,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-07T10:12:55.911Z",
+    "updated_at": "2026-10-07T10:12:55.911Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 16,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-07T10:13:02.417Z",
+    "updated_at": "2026-10-07T10:13:02.417Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 17,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-07T10:13:19.916Z",
+    "updated_at": "2026-10-07T10:13:19.917Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 18,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-07T10:15:32.110Z",
+    "updated_at": "2026-10-07T10:15:32.110Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 19,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-07T10:16:43.548Z",
+    "updated_at": "2026-10-07T10:16:43.548Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 20,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-07T10:23:22.604Z",
+    "updated_at": "2026-10-07T10:23:22.604Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 21,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-07T11:02:40.910Z",
+    "updated_at": "2026-10-07T11:02:40.910Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 22,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "German",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "German Practice",
+    "created_at": "2026-10-07T11:02:58.239Z",
+    "updated_at": "2026-10-07T11:02:58.239Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 23,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "English",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "English Practice",
+    "created_at": "2026-10-07T11:03:56.810Z",
+    "updated_at": "2026-10-07T11:03:56.810Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 24,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "English",
+    "level": "C2",
+    "stage": "Greetings and Introductions",
+    "title": "English Practice",
+    "created_at": "2026-10-07T11:04:34.006Z",
+    "updated_at": "2026-10-07T11:04:34.006Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 25,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "C2",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-07T11:04:49.395Z",
+    "updated_at": "2026-10-07T11:04:49.395Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 26,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-07T11:05:29.940Z",
+    "updated_at": "2026-10-07T11:05:29.940Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 27,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T11:53:52.430Z",
+    "updated_at": "2026-10-22T11:53:52.430Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 28,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T12:04:39.547Z",
+    "updated_at": "2026-10-22T12:04:39.547Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 29,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T12:04:42.058Z",
+    "updated_at": "2026-10-22T12:04:42.058Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 30,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T12:04:42.813Z",
+    "updated_at": "2026-10-22T12:04:42.813Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 31,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T12:07:03.016Z",
+    "updated_at": "2026-10-22T12:07:03.016Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 32,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T12:07:04.524Z",
+    "updated_at": "2026-10-22T12:07:04.524Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 33,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T12:07:04.711Z",
+    "updated_at": "2026-10-22T12:07:04.711Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 34,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T12:07:04.980Z",
+    "updated_at": "2026-10-22T12:07:04.980Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 35,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T12:07:31.702Z",
+    "updated_at": "2026-10-22T12:07:31.702Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 36,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T12:12:27.224Z",
+    "updated_at": "2026-10-22T12:12:27.224Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 37,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-22T12:25:27.764Z",
+    "updated_at": "2026-10-22T12:25:27.764Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 38,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-23T09:57:53.029Z",
+    "updated_at": "2026-10-23T09:57:53.029Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 39,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-23T09:58:02.549Z",
+    "updated_at": "2026-10-23T09:58:02.549Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 40,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-23T09:58:19.431Z",
+    "updated_at": "2026-10-23T09:58:19.431Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 41,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-23T09:58:39.944Z",
+    "updated_at": "2026-10-23T09:58:39.944Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 42,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-23T09:58:46.988Z",
+    "updated_at": "2026-10-23T09:58:46.988Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 43,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-23T09:58:52.920Z",
+    "updated_at": "2026-10-23T09:58:52.920Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 44,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "English",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "English Practice",
+    "created_at": "2026-10-23T09:58:58.496Z",
+    "updated_at": "2026-10-23T09:58:58.496Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 45,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-23T10:03:34.511Z",
+    "updated_at": "2026-10-23T10:03:34.511Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 46,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "German",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "German Practice",
+    "created_at": "2026-10-23T10:03:54.105Z",
+    "updated_at": "2026-10-23T10:03:54.105Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 47,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-23T10:04:28.003Z",
+    "updated_at": "2026-10-23T10:04:28.003Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 48,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-23T10:17:06.295Z",
+    "updated_at": "2026-10-23T10:17:06.295Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 49,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-27T14:59:03.899Z",
+    "updated_at": "2026-10-27T14:59:03.899Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 50,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-27T14:59:08.077Z",
+    "updated_at": "2026-10-27T14:59:08.077Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 51,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-27T16:33:29.488Z",
+    "updated_at": "2026-10-27T16:33:29.488Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 52,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-27T16:35:39.687Z",
+    "updated_at": "2026-10-27T16:35:39.687Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 53,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-27T16:35:46.654Z",
+    "updated_at": "2026-10-27T16:35:46.654Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 54,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-27T16:53:38.502Z",
+    "updated_at": "2026-10-27T16:53:38.502Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 55,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-28T10:35:41.642Z",
+    "updated_at": "2026-10-28T10:35:41.642Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 56,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-28T10:37:23.042Z",
+    "updated_at": "2026-10-28T10:37:23.042Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 57,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-28T10:39:24.577Z",
+    "updated_at": "2026-10-28T10:39:24.577Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 58,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-28T10:40:10.585Z",
+    "updated_at": "2026-10-28T10:40:10.585Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 59,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-10-28T10:40:33.503Z",
+    "updated_at": "2026-10-28T10:40:33.503Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 60,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-28T10:40:36.488Z",
+    "updated_at": "2026-10-28T10:40:36.488Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 61,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-28T10:41:07.152Z",
+    "updated_at": "2026-10-28T10:41:07.152Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 62,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-10-28T12:01:51.863Z",
+    "updated_at": "2026-10-28T12:01:51.863Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 63,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-11-05T07:35:27.059Z",
+    "updated_at": "2026-11-05T07:35:27.059Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 64,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-05T07:35:33.654Z",
+    "updated_at": "2026-11-05T07:35:33.654Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 65,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-11-05T07:35:43.948Z",
+    "updated_at": "2026-11-05T07:35:43.948Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 66,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-05T07:35:51.168Z",
+    "updated_at": "2026-11-05T07:35:51.168Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 67,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-05T07:35:55.065Z",
+    "updated_at": "2026-11-05T07:35:55.065Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 68,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-05T07:41:59.117Z",
+    "updated_at": "2026-11-05T07:41:59.118Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 69,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-05T07:42:04.504Z",
+    "updated_at": "2026-11-05T07:42:04.504Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 70,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "German",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "German Practice",
+    "created_at": "2026-11-05T07:45:50.982Z",
+    "updated_at": "2026-11-05T07:45:50.982Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 71,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-11-05T07:46:31.273Z",
+    "updated_at": "2026-11-05T07:46:31.273Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 72,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-11-05T07:49:59.559Z",
+    "updated_at": "2026-11-05T07:49:59.559Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 73,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-11-05T07:54:26.222Z",
+    "updated_at": "2026-11-05T07:54:26.222Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 74,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-05T08:02:56.093Z",
+    "updated_at": "2026-11-05T08:02:56.093Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 75,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A2",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-05T08:02:59.891Z",
+    "updated_at": "2026-11-05T08:02:59.891Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 76,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-05T08:03:04.481Z",
+    "updated_at": "2026-11-05T08:03:04.481Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 77,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-11T08:17:16.297Z",
+    "updated_at": "2026-11-11T08:17:16.297Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 78,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-11T08:18:04.837Z",
+    "updated_at": "2026-11-11T08:18:04.837Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 79,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-11T08:18:16.289Z",
+    "updated_at": "2026-11-11T08:18:16.289Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 80,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "English",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "English Practice",
+    "created_at": "2026-11-11T08:28:41.471Z",
+    "updated_at": "2026-11-11T08:28:41.471Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 81,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-11T08:30:24.581Z",
+    "updated_at": "2026-11-11T08:30:24.581Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 82,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-12T14:41:35.716Z",
+    "updated_at": "2026-11-12T14:41:35.716Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 83,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-12T14:41:49.929Z",
+    "updated_at": "2026-11-12T14:41:49.929Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 84,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Greetings and Introductions",
+    "title": "French Practice",
+    "created_at": "2026-11-12T14:41:51.464Z",
+    "updated_at": "2026-11-12T14:41:51.464Z"
+  }
+},
+{
+  "model": "ai_engine.conversation",
+  "pk": 85,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "learning_language": "French",
+    "level": "A1",
+    "stage": "Speaking Practice",
+    "title": "French Speaking Practice",
+    "created_at": "2026-11-12T14:43:45.578Z",
+    "updated_at": "2026-11-12T14:43:45.578Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 1,
+  "fields": {
+    "conversation": 1,
+    "role": "user",
+    "message": "Bonjour ! Je m'appelle Akash.",
+    "created_at": "2026-10-05T08:43:50.804Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 2,
+  "fields": {
+    "conversation": 1,
+    "role": "model",
+    "message": "Bonjour Akash ! Enchanté. Comment ça va ?",
+    "created_at": "2026-10-05T08:43:50.808Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 3,
+  "fields": {
+    "conversation": 1,
+    "role": "user",
+    "message": "Je vais bien. Comment tu t'appelles ?",
+    "created_at": "2026-10-05T08:44:11.390Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 4,
+  "fields": {
+    "conversation": 1,
+    "role": "model",
+    "message": "Je m'appelle Lingua. \n\nEt tu habites où, Akash ?",
+    "created_at": "2026-10-05T08:44:11.394Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 5,
+  "fields": {
+    "conversation": 3,
+    "role": "user",
+    "message": "hello",
+    "created_at": "2026-10-05T08:53:57.249Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 6,
+  "fields": {
+    "conversation": 3,
+    "role": "model",
+    "message": "Bonjour ! Comment ça va ? \n\nComment tu t'appelles ?",
+    "created_at": "2026-10-05T08:53:57.254Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 7,
+  "fields": {
+    "conversation": 3,
+    "role": "user",
+    "message": "je m appelle akash,je voudrais un cafe",
+    "created_at": "2026-10-05T08:54:25.191Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 8,
+  "fields": {
+    "conversation": 3,
+    "role": "model",
+    "message": "Bonjour Akash ! Enchanté. \n\nUn café, c'est très bien ! \n\nEt toi, comment ça va aujourd'hui ?",
+    "created_at": "2026-10-05T08:54:25.196Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 9,
+  "fields": {
+    "conversation": 3,
+    "role": "user",
+    "message": "je suis aujourd super",
+    "created_at": "2026-10-05T09:05:15.887Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 10,
+  "fields": {
+    "conversation": 3,
+    "role": "model",
+    "message": "Super ! Tu es en forme ! (Petite correction : on dit plutôt \"Je vais super bien aujourd'hui\" ou \"Je suis super aujourd'hui\").\n\nDis-moi, Akash, tu habites où ?",
+    "created_at": "2026-10-05T09:05:15.891Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 11,
+  "fields": {
+    "conversation": 3,
+    "role": "user",
+    "message": "what does that both mean",
+    "created_at": "2026-10-05T09:06:18.045Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 12,
+  "fields": {
+    "conversation": 3,
+    "role": "model",
+    "message": "Ah, pas de problème ! \n\n\"Je vais super bien aujourd'hui\" means \"I am doing super well today.\"\n\"Je suis super aujourd'hui\" means \"I am super today.\"\n\nBoth are good, but \"Je vais super bien\" is very natural in French!\n\nEt dis-moi, Akash, **tu habites où ?** (Where do you live?)",
+    "created_at": "2026-10-05T09:06:18.049Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 13,
+  "fields": {
+    "conversation": 11,
+    "role": "user",
+    "message": "bonjour",
+    "created_at": "2026-10-05T10:25:55.068Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 14,
+  "fields": {
+    "conversation": 11,
+    "role": "model",
+    "message": "Bonjour ! Comment ça va ?",
+    "created_at": "2026-10-05T10:25:55.073Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 15,
+  "fields": {
+    "conversation": 11,
+    "role": "user",
+    "message": "je voudrais un cafe or un the\r\ncomment ca va",
+    "created_at": "2026-10-05T10:26:20.994Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 16,
+  "fields": {
+    "conversation": 11,
+    "role": "model",
+    "message": "Bonjour ! Ça va bien, merci ! Et toi, ça va ? \n\nTu veux un café ou un thé ? (Attention, en français on dit \"un café ou un thé\" !)",
+    "created_at": "2026-10-05T10:26:20.999Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 17,
+  "fields": {
+    "conversation": 14,
+    "role": "user",
+    "message": "bonjour ai",
+    "created_at": "2026-10-05T11:02:36.340Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 18,
+  "fields": {
+    "conversation": 14,
+    "role": "model",
+    "message": "Bonjour ! Comment ça va ? \n\nComment tu t'appelles ?",
+    "created_at": "2026-10-05T11:02:36.345Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 19,
+  "fields": {
+    "conversation": 14,
+    "role": "user",
+    "message": "je m appelle akash",
+    "created_at": "2026-10-05T11:02:58.508Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 20,
+  "fields": {
+    "conversation": 14,
+    "role": "model",
+    "message": "Enchanté, Akash ! \n\nEt tu habites où ?",
+    "created_at": "2026-10-05T11:02:58.512Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 21,
+  "fields": {
+    "conversation": 14,
+    "role": "user",
+    "message": "je habite a india",
+    "created_at": "2026-10-05T11:03:25.788Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 22,
+  "fields": {
+    "conversation": 14,
+    "role": "model",
+    "message": "En français, on dit \"J'habite **en** Inde\". (Ou \"J'habite à New Delhi\", par exemple !)\n\nTu habites dans quelle ville en Inde ?",
+    "created_at": "2026-10-05T11:03:25.792Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 23,
+  "fields": {
+    "conversation": 17,
+    "role": "user",
+    "message": "bonjour",
+    "created_at": "2026-10-07T10:13:21.196Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 24,
+  "fields": {
+    "conversation": 17,
+    "role": "model",
+    "message": "Bonjour ! Comment ça va ?",
+    "created_at": "2026-10-07T10:13:21.200Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 25,
+  "fields": {
+    "conversation": 17,
+    "role": "user",
+    "message": "je voudrais un cafe sil plait",
+    "created_at": "2026-10-07T10:13:57.964Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 26,
+  "fields": {
+    "conversation": 17,
+    "role": "model",
+    "message": "Bonjour ! Un café, très bien. \n\n*(Petite correction : on dit « s'il vous plaît » ou « s'il te plaît »).*\n\nComment tu t'appelles ?",
+    "created_at": "2026-10-07T10:13:57.969Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 27,
+  "fields": {
+    "conversation": 17,
+    "role": "user",
+    "message": "je voudrais un chapeau",
+    "created_at": "2026-10-07T10:15:00.373Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 28,
+  "fields": {
+    "conversation": 17,
+    "role": "model",
+    "message": "Ah, un chapeau ! Tu veux un chapeau, pas un café ? D'accord ! \n\nComment tu t'appelles ?",
+    "created_at": "2026-10-07T10:15:00.378Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 29,
+  "fields": {
+    "conversation": 22,
+    "role": "user",
+    "message": "guden morgen",
+    "created_at": "2026-10-07T11:03:09.595Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 30,
+  "fields": {
+    "conversation": 22,
+    "role": "model",
+    "message": "Guten Morgen! Wie geht es dir?",
+    "created_at": "2026-10-07T11:03:09.601Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 31,
+  "fields": {
+    "conversation": 22,
+    "role": "user",
+    "message": "i am fine",
+    "created_at": "2026-10-07T11:03:23.673Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 32,
+  "fields": {
+    "conversation": 22,
+    "role": "model",
+    "message": "Das ist schön! (Auf Deutsch sagen wir: \"Mir geht es gut.\")\n\nUnd wie heißt du?",
+    "created_at": "2026-10-07T11:03:23.680Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 33,
+  "fields": {
+    "conversation": 23,
+    "role": "user",
+    "message": "good morning",
+    "created_at": "2026-10-07T11:04:05.737Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 34,
+  "fields": {
+    "conversation": 23,
+    "role": "model",
+    "message": "Good morning! How are you today? What is your name?",
+    "created_at": "2026-10-07T11:04:05.742Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 35,
+  "fields": {
+    "conversation": 23,
+    "role": "user",
+    "message": "im sam",
+    "created_at": "2026-10-07T11:04:12.273Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 36,
+  "fields": {
+    "conversation": 23,
+    "role": "model",
+    "message": "Nice to meet you, Sam! \n\nWhere are you from, Sam?",
+    "created_at": "2026-10-07T11:04:12.275Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 37,
+  "fields": {
+    "conversation": 23,
+    "role": "user",
+    "message": "india",
+    "created_at": "2026-10-07T11:04:18.521Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 38,
+  "fields": {
+    "conversation": 23,
+    "role": "model",
+    "message": "India! That is a very nice country. \n\nSam, what do you like to do? Do you like sports, music, or reading?",
+    "created_at": "2026-10-07T11:04:18.537Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 39,
+  "fields": {
+    "conversation": 24,
+    "role": "user",
+    "message": "hello",
+    "created_at": "2026-10-07T11:04:39.635Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 40,
+  "fields": {
+    "conversation": 24,
+    "role": "model",
+    "message": "Greetings! It's a pleasure to make your acquaintance. How are you doing today, and what brings you to our session?",
+    "created_at": "2026-10-07T11:04:39.641Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 41,
+  "fields": {
+    "conversation": 25,
+    "role": "user",
+    "message": "bonjour",
+    "created_at": "2026-10-07T11:04:56.883Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 42,
+  "fields": {
+    "conversation": 25,
+    "role": "model",
+    "message": "Bonjour ! C'est un plaisir de faire votre connaissance. En cette entame de notre échange, j'aimerais savoir ce qui vous amène à vous perfectionner en français. Avez-vous des objectifs professionnels précis, ou s'agit-il plutôt d'une quête d'excellence personnelle et littéraire ?",
+    "created_at": "2026-10-07T11:04:56.883Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 43,
+  "fields": {
+    "conversation": 26,
+    "role": "user",
+    "message": "bonjour",
+    "created_at": "2026-10-07T11:05:35.912Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 44,
+  "fields": {
+    "conversation": 26,
+    "role": "model",
+    "message": "Bonjour ! Comment tu t'appelles ?",
+    "created_at": "2026-10-07T11:05:35.917Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 45,
+  "fields": {
+    "conversation": 27,
+    "role": "user",
+    "message": "Bonjour, comment ça va ?",
+    "created_at": "2026-10-22T11:54:34.693Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 46,
+  "fields": {
+    "conversation": 27,
+    "role": "model",
+    "message": "Bonjour ! Ça va bien, merci. Et vous, comment ça va ? \n\nQu'est-ce que vous aimez faire pendant votre temps libre ?",
+    "created_at": "2026-10-22T11:54:34.697Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 47,
+  "fields": {
+    "conversation": 27,
+    "role": "user",
+    "message": "Étudiante, Paris ou Lyon ?",
+    "created_at": "2026-10-22T11:56:05.436Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 48,
+  "fields": {
+    "conversation": 27,
+    "role": "model",
+    "message": "Ah, je comprends ! Vous êtes étudiante. \n\nVous habitez à Paris ou à Lyon ?",
+    "created_at": "2026-10-22T11:56:05.440Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 49,
+  "fields": {
+    "conversation": 27,
+    "role": "user",
+    "message": "Guten Morgen",
+    "created_at": "2026-10-22T11:56:52.723Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 50,
+  "fields": {
+    "conversation": 27,
+    "role": "model",
+    "message": "Bonjour ! \n\nOn parle en français, d'accord ? \n\nVous habitez à Paris ou à Lyon ?",
+    "created_at": "2026-10-22T11:56:52.726Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 51,
+  "fields": {
+    "conversation": 27,
+    "role": "user",
+    "message": "Hello, how are you?",
+    "created_at": "2026-10-22T11:57:30.828Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 52,
+  "fields": {
+    "conversation": 27,
+    "role": "model",
+    "message": "Bonjour ! Je vais bien, merci. \n\nMais n'oubliez pas, nous parlons en français ! \n\nVous habitez à Paris ou à Lyon ?",
+    "created_at": "2026-10-22T11:57:30.832Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 53,
+  "fields": {
+    "conversation": 36,
+    "role": "user",
+    "message": "Guten Morgen.",
+    "created_at": "2026-10-22T12:14:09.498Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 54,
+  "fields": {
+    "conversation": 36,
+    "role": "model",
+    "message": "Bonjour ! Comment ça va aujourd'hui ?",
+    "created_at": "2026-10-22T12:14:09.504Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 55,
+  "fields": {
+    "conversation": 37,
+    "role": "user",
+    "message": "Guten Morgen.",
+    "created_at": "2026-10-22T12:25:52.102Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 56,
+  "fields": {
+    "conversation": 37,
+    "role": "model",
+    "message": "Guten Morgen! Wie geht es dir heute?",
+    "created_at": "2026-10-22T12:25:52.103Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 57,
+  "fields": {
+    "conversation": 37,
+    "role": "user",
+    "message": "Good morning, how are you?",
+    "created_at": "2026-10-22T12:27:04.909Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 58,
+  "fields": {
+    "conversation": 37,
+    "role": "model",
+    "message": "Good morning! I am very well, thank you. How are you today?",
+    "created_at": "2026-10-22T12:27:04.910Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 59,
+  "fields": {
+    "conversation": 37,
+    "role": "user",
+    "message": "Bonjour, comment allez-vous ?",
+    "created_at": "2026-10-22T12:27:39.196Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 60,
+  "fields": {
+    "conversation": 37,
+    "role": "model",
+    "message": "Bonjour ! Je vais très bien, merci. Et vous, comment ça va aujourd'hui ?",
+    "created_at": "2026-10-22T12:27:39.197Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 61,
+  "fields": {
+    "conversation": 37,
+    "role": "user",
+    "message": "Tu voudrais un café et un thé ?",
+    "created_at": "2026-10-22T12:29:28.097Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 62,
+  "fields": {
+    "conversation": 37,
+    "role": "model",
+    "message": "Oui, je veux bien un thé, s'il vous plaît ! Et vous, qu'est-ce que vous aimez boire le matin ?",
+    "created_at": "2026-10-22T12:29:28.098Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 63,
+  "fields": {
+    "conversation": 37,
+    "role": "user",
+    "message": "J'voudrais un café",
+    "created_at": "2026-10-22T12:31:03.602Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 64,
+  "fields": {
+    "conversation": 37,
+    "role": "model",
+    "message": "Un café, c'est très bien ! Avec du sucre et du lait ?",
+    "created_at": "2026-10-22T12:31:03.603Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 65,
+  "fields": {
+    "conversation": 37,
+    "role": "user",
+    "message": "What is the color of your umbrella? Green or blue?",
+    "created_at": "2026-10-22T12:34:19.763Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 66,
+  "fields": {
+    "conversation": 37,
+    "role": "model",
+    "message": "Mon parapluie est bleu ! Et vous, quelle est la couleur de votre parapluie ?",
+    "created_at": "2026-10-22T12:34:19.764Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 67,
+  "fields": {
+    "conversation": 37,
+    "role": "user",
+    "message": "Good morning. How are you?",
+    "created_at": "2026-10-22T12:35:42.741Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 68,
+  "fields": {
+    "conversation": 37,
+    "role": "model",
+    "message": "Bonjour ! Je vais très bien, merci. Et vous, comment ça va aujourd'hui ?",
+    "created_at": "2026-10-22T12:35:42.742Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 69,
+  "fields": {
+    "conversation": 37,
+    "role": "user",
+    "message": "Good morning. How are you?",
+    "created_at": "2026-10-22T12:37:09.921Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 70,
+  "fields": {
+    "conversation": 37,
+    "role": "model",
+    "message": "Good morning again! I am doing great, thank you. What would you like to do today?",
+    "created_at": "2026-10-22T12:37:09.921Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 71,
+  "fields": {
+    "conversation": 42,
+    "role": "user",
+    "message": "bonjour",
+    "created_at": "2026-10-23T09:58:48.019Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 72,
+  "fields": {
+    "conversation": 42,
+    "role": "model",
+    "message": "Bonjour ! Comment tu t'appelles ?",
+    "created_at": "2026-10-23T09:58:48.023Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 73,
+  "fields": {
+    "conversation": 46,
+    "role": "user",
+    "message": "Guden morgen",
+    "created_at": "2026-10-23T10:04:02.076Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 74,
+  "fields": {
+    "conversation": 46,
+    "role": "model",
+    "message": "Guten Morgen! Wie geht es dir?",
+    "created_at": "2026-10-23T10:04:02.081Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 75,
+  "fields": {
+    "conversation": 47,
+    "role": "user",
+    "message": "Bonjour.",
+    "created_at": "2026-10-23T10:04:58.957Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 76,
+  "fields": {
+    "conversation": 47,
+    "role": "model",
+    "message": "Bonjour ! Comment ça va aujourd'hui ?",
+    "created_at": "2026-10-23T10:04:58.958Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 77,
+  "fields": {
+    "conversation": 48,
+    "role": "user",
+    "message": "Bonjour, comment ça va ?",
+    "created_at": "2026-10-23T10:17:18.188Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 78,
+  "fields": {
+    "conversation": 48,
+    "role": "model",
+    "message": "Hello! I am doing well, thank you! How are you doing today?",
+    "created_at": "2026-10-23T10:17:18.189Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 79,
+  "fields": {
+    "conversation": 48,
+    "role": "user",
+    "message": "Tu voudrais un café ou un thé ?",
+    "created_at": "2026-10-23T10:18:14.707Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 80,
+  "fields": {
+    "conversation": 48,
+    "role": "model",
+    "message": "Bonjour ! Ça va très bien, merci. \n\nJe voudrais un café, s'il vous plaît. Et vous, qu'est-ce que vous préférez ?",
+    "created_at": "2026-10-23T10:18:14.708Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 81,
+  "fields": {
+    "conversation": 48,
+    "role": "user",
+    "message": "Mon très humble enfant.",
+    "created_at": "2026-10-23T10:19:48.478Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 82,
+  "fields": {
+    "conversation": 48,
+    "role": "model",
+    "message": "Das verstehe ich nicht ganz. Trinken Sie auch gerne Kaffee?",
+    "created_at": "2026-10-23T10:19:48.479Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 83,
+  "fields": {
+    "conversation": 48,
+    "role": "user",
+    "message": "J'ai voudrais un croissant",
+    "created_at": "2026-10-23T10:20:13.759Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 84,
+  "fields": {
+    "conversation": 48,
+    "role": "model",
+    "message": "Ein Croissant schmeckt sehr gut zum Kaffee! Essen Sie das Croissant mit Butter oder Marmelade?",
+    "created_at": "2026-10-23T10:20:13.760Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 85,
+  "fields": {
+    "conversation": 56,
+    "role": "user",
+    "message": "Bonjour Comment ca va",
+    "created_at": "2026-10-28T10:37:24.198Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 86,
+  "fields": {
+    "conversation": 56,
+    "role": "model",
+    "message": "Bonjour ! Ça va bien, merci. Et toi, comment ça va ? \n\nComment tu t'appelles ?",
+    "created_at": "2026-10-28T10:37:24.203Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 87,
+  "fields": {
+    "conversation": 62,
+    "role": "user",
+    "message": "Bonjour comment ça va ?",
+    "created_at": "2026-10-28T12:02:26.575Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 88,
+  "fields": {
+    "conversation": 62,
+    "role": "model",
+    "message": "Bonjour ! Ça va très bien, merci. Et vous, comment ça va aujourd'hui ?",
+    "created_at": "2026-10-28T12:02:26.576Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 89,
+  "fields": {
+    "conversation": 69,
+    "role": "user",
+    "message": "hi",
+    "created_at": "2026-11-05T07:42:05.688Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 90,
+  "fields": {
+    "conversation": 69,
+    "role": "model",
+    "message": "Bonjour ! Comment ça va ? \n\nComment tu t'appelles ?",
+    "created_at": "2026-11-05T07:42:05.694Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 91,
+  "fields": {
+    "conversation": 69,
+    "role": "user",
+    "message": "Bonjour je m appelle user  ca va bien",
+    "created_at": "2026-11-05T07:43:34.673Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 92,
+  "fields": {
+    "conversation": 69,
+    "role": "model",
+    "message": "Bonjour ! Enchanté, user. Ça va bien aussi, merci !\n\nEt toi, tu habites où ?",
+    "created_at": "2026-11-05T07:43:34.678Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 93,
+  "fields": {
+    "conversation": 69,
+    "role": "user",
+    "message": "je vient de lyon et toi",
+    "created_at": "2026-11-05T07:44:35.884Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 94,
+  "fields": {
+    "conversation": 69,
+    "role": "model",
+    "message": "C'est super, Lyon ! \n\nMoi, je suis une intelligence artificielle, alors je n'ai pas de maison, mais j'habite dans l'ordinateur ! \n\n*Petite correction amicale : on écrit « je vien**s** » avec un « s » à la fin.*\n\nQu'est-ce que tu aimes faire à Lyon ?",
+    "created_at": "2026-11-05T07:44:35.888Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 95,
+  "fields": {
+    "conversation": 69,
+    "role": "user",
+    "message": "merci for the correction",
+    "created_at": "2026-11-05T07:45:18.886Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 96,
+  "fields": {
+    "conversation": 69,
+    "role": "model",
+    "message": "De rien ! \n\nTu peux répondre en français : qu'est-ce que tu aimes faire à Lyon ? (Ou tu peux me dire ce que tu fais dans la vie !)",
+    "created_at": "2026-11-05T07:45:18.890Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 97,
+  "fields": {
+    "conversation": 70,
+    "role": "user",
+    "message": "guten morgen",
+    "created_at": "2026-11-05T07:45:59.585Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 98,
+  "fields": {
+    "conversation": 70,
+    "role": "model",
+    "message": "Guten Morgen! Wie geht es dir? Und wie heißt du?",
+    "created_at": "2026-11-05T07:45:59.590Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 99,
+  "fields": {
+    "conversation": 70,
+    "role": "user",
+    "message": "danke",
+    "created_at": "2026-11-05T07:46:11.657Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 100,
+  "fields": {
+    "conversation": 70,
+    "role": "model",
+    "message": "Bitte! \n\nUnd wie heißt du? (What is your name?)",
+    "created_at": "2026-11-05T07:46:11.662Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 101,
+  "fields": {
+    "conversation": 72,
+    "role": "user",
+    "message": "Bonjour, comment ça va ?",
+    "created_at": "2026-11-05T07:50:18.374Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 102,
+  "fields": {
+    "conversation": 72,
+    "role": "model",
+    "message": "Bonjour ! Ça va très bien, merci. Et vous, comment ça va aujourd'hui ?",
+    "created_at": "2026-11-05T07:50:18.375Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 103,
+  "fields": {
+    "conversation": 72,
+    "role": "user",
+    "message": "C'est un bien grand mot",
+    "created_at": "2026-11-05T07:52:10.100Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 104,
+  "fields": {
+    "conversation": 72,
+    "role": "model",
+    "message": "Oh, je comprends ! Ce n'est pas un jour facile ? Qu'est-ce qui se passe ?",
+    "created_at": "2026-11-05T07:52:10.100Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 105,
+  "fields": {
+    "conversation": 79,
+    "role": "user",
+    "message": "bonjour comment ca va",
+    "created_at": "2026-11-11T08:18:18.140Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 106,
+  "fields": {
+    "conversation": 79,
+    "role": "model",
+    "message": "Bonjour ! Ça va bien, merci. Et toi, comment ça va ? Comment tu t'appelles ?",
+    "created_at": "2026-11-11T08:18:18.146Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 107,
+  "fields": {
+    "conversation": 80,
+    "role": "user",
+    "message": "hello enthoke und vishesham",
+    "created_at": "2026-11-11T08:29:20.100Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 108,
+  "fields": {
+    "conversation": 80,
+    "role": "model",
+    "message": "Hello! \n\nIt looks like you are speaking Malayalam. Let's practice in English! \n\nMy name is Lingua AI. What is your name?",
+    "created_at": "2026-11-11T08:29:20.108Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 109,
+  "fields": {
+    "conversation": 83,
+    "role": "user",
+    "message": "bonjour comment ca va",
+    "created_at": "2026-11-12T14:41:51.980Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 110,
+  "fields": {
+    "conversation": 83,
+    "role": "model",
+    "message": "Bonjour ! Ça va très bien, merci. Et toi, comment ça va ? Comment tu t'appelles ?",
+    "created_at": "2026-11-12T14:41:51.990Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 111,
+  "fields": {
+    "conversation": 84,
+    "role": "user",
+    "message": "bonjour comment ca va",
+    "created_at": "2026-11-12T14:42:02.109Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 112,
+  "fields": {
+    "conversation": 84,
+    "role": "model",
+    "message": "Bonjour ! Ça va bien, merci. Et toi, comment ça va ? \n\nComment tu t'appelles ?",
+    "created_at": "2026-11-12T14:42:02.111Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 113,
+  "fields": {
+    "conversation": 85,
+    "role": "user",
+    "message": "Bonjour, comment ça va ?",
+    "created_at": "2026-11-12T14:43:58.777Z"
+  }
+},
+{
+  "model": "ai_engine.conversationmessage",
+  "pk": 114,
+  "fields": {
+    "conversation": 85,
+    "role": "model",
+    "message": "Bonjour ! Ça va très bien, merci. Et vous, comment ça va aujourd'hui ?",
+    "created_at": "2026-11-12T14:43:58.778Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "suis",
+    "source_language": null,
+    "target_language": null,
+    "translation": "am / follow",
+    "meaning": "\"Suis\" has two main meanings depending on the verb it comes from: 1. As the first-person singular form of *être* (to be), it means \"am\" (I am). 2. As the first- and second-person singular form of *suivre* (to follow), it means \"follow\" or \"am following\".",
+    "example_sentence": "Je suis fatigué aujourd'hui.",
+    "created_at": "2026-10-05T09:24:26.627Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "suis",
+    "source_language": null,
+    "target_language": null,
+    "translation": "am / follow",
+    "meaning": "\"Suis\" is most commonly the first-person singular form of the verb \"être\" (to be), meaning \"am\". It is also the first and second-person singular form of the verb \"suivre\" (to follow), meaning \"follow\".",
+    "example_sentence": "Je suis fatigué aujourd'hui.",
+    "created_at": "2026-10-05T09:24:27.298Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "suis",
+    "source_language": null,
+    "target_language": null,
+    "translation": "am / follow",
+    "meaning": "\"Suis\" has two main meanings depending on the verb: 1) It is the first-person singular form of the verb \"être\" (to be), meaning \"am\". 2) It is the first- or second-person singular form of the verb \"suivre\" (to follow), meaning \"follow\".",
+    "example_sentence": "Je suis fatigué aujourd'hui.",
+    "created_at": "2026-10-05T09:24:27.965Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 4,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "suis",
+    "source_language": null,
+    "target_language": null,
+    "translation": "am / follow",
+    "meaning": "\"Suis\" is most commonly the first-person singular form of the verb \"être\" (to be), meaning \"am\". It is also the first and second-person singular form of the verb \"suivre\" (to follow).",
+    "example_sentence": "Je suis fatigué aujourd'hui.",
+    "created_at": "2026-10-05T09:24:28.278Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "vous",
+    "source_language": null,
+    "target_language": null,
+    "translation": "you",
+    "meaning": "A formal pronoun used to address one person politely, or multiple people (you/yale). Note: \"vous\" is actually a French word, not German. The German equivalent is \"Sie\".",
+    "example_sentence": "Haben Sie Zeit?",
+    "created_at": "2026-10-05T09:25:24.352Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 6,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "chemise",
+    "source_language": null,
+    "target_language": null,
+    "translation": "shirt",
+    "meaning": "A piece of clothing worn on the upper body, typically with buttons, a collar, and sleeves. It can also mean a folder for holding papers.",
+    "example_sentence": "Il porte une chemise blanche pour aller au travail.",
+    "created_at": "2026-10-05T09:26:17.220Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 7,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "robe",
+    "source_language": null,
+    "target_language": null,
+    "translation": "dress / gown",
+    "meaning": "A piece of clothing worn mostly by women and girls that covers the upper body and hangs down over the legs. It can also refer to a lawyer's or judge's official gown.",
+    "example_sentence": "Elle porte une belle robe rouge pour la fête.",
+    "created_at": "2026-10-05T10:23:23.641Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 8,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "hat",
+    "source_language": null,
+    "target_language": null,
+    "translation": "hat",
+    "meaning": "A piece of clothing worn on the head, usually to protect against weather or for fashion.",
+    "example_sentence": "She wore a red hat to keep her head warm in the winter.",
+    "created_at": "2026-10-05T10:23:52.964Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 9,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "robe",
+    "source_language": null,
+    "target_language": null,
+    "translation": "dress / gown",
+    "meaning": "A piece of clothing worn mostly by women and girls that covers the upper body and hangs down over the legs.",
+    "example_sentence": "Elle porte une belle robe rouge.",
+    "created_at": "2026-10-05T10:24:16.774Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 10,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "robe",
+    "source_language": null,
+    "target_language": null,
+    "translation": "robe",
+    "meaning": "A long, loose piece of clothing, often worn at home (like a bathrobe) or for special ceremonies.",
+    "example_sentence": "She wore a soft, warm robe after her shower.",
+    "created_at": "2026-10-05T10:24:27.318Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 11,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "bonjour",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "",
+    "meaning": "",
+    "example_sentence": "",
+    "created_at": "2026-10-05T10:44:17.154Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 12,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "bonjour",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "",
+    "meaning": "",
+    "example_sentence": "",
+    "created_at": "2026-10-05T10:44:25.441Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 13,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "bonjour",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "",
+    "meaning": "",
+    "example_sentence": "",
+    "created_at": "2026-10-05T10:44:49.532Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 14,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "bonjour",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "",
+    "meaning": "",
+    "example_sentence": "",
+    "created_at": "2026-10-05T10:44:50.353Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 15,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "bonjour",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "",
+    "meaning": "",
+    "example_sentence": "",
+    "created_at": "2026-10-05T10:44:55.686Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 16,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "hello",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "bonjour / salut",
+    "meaning": "Une formule de politesse pour saluer quelqu'un.",
+    "example_sentence": "Hello, how are you today?",
+    "created_at": "2026-10-05T10:47:31.932Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 17,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "hello",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "hello, hi",
+    "meaning": "A common greeting used when meeting someone or answering the phone.",
+    "example_sentence": "Bonjour, comment ça va ?",
+    "created_at": "2026-10-05T10:47:59.898Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 18,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "sius",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "Are you / If you are (Informal/Regional spelling)",
+    "meaning": "This is a non-standard or phonetic spelling often used in informal writing or regional French to represent \"si tu\" (if you) or \"tu es\" (you are), depending on the context.",
+    "example_sentence": "Si tu veux venir, on peut partir ensemble.",
+    "created_at": "2026-10-05T10:48:12.283Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 19,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "enchante",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "Nice to meet you / Delighted",
+    "meaning": "A polite expression used when meeting someone for the first time.",
+    "example_sentence": "Enchanté, je m'appelle Thomas.",
+    "created_at": "2026-10-05T10:48:36.939Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 20,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "hello",
+    "source_language": "English",
+    "target_language": "German",
+    "translation": "Hallo",
+    "meaning": "Ein gebräuchlicher Gruß, um jemanden zu begrüßen.",
+    "example_sentence": "Hello, how are you today?",
+    "created_at": "2026-10-05T10:48:58.794Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 21,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "good morning",
+    "source_language": "English",
+    "target_language": "German",
+    "translation": "Guten Morgen",
+    "meaning": "Ein Gruß am Morgen, den man benutzt, wenn man jemanden zum ersten Mal an diesem Tag trifft.",
+    "example_sentence": "Good morning, how did you sleep?",
+    "created_at": "2026-10-05T10:49:13.548Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 22,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "Guten Morgen",
+    "source_language": "German",
+    "target_language": "French",
+    "translation": "Bonjour",
+    "meaning": "Une formule de politesse utilisée pour saluer quelqu'un le matin.",
+    "example_sentence": "Guten Morgen, wie geht es dir?",
+    "created_at": "2026-10-05T10:49:32.207Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 23,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "Guten Morgen",
+    "source_language": "German",
+    "target_language": "English",
+    "translation": "Good morning",
+    "meaning": "A polite greeting used in the morning until around noon.",
+    "example_sentence": "Guten Morgen, wie geht es dir?",
+    "created_at": "2026-10-05T10:49:41.790Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 24,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "Guten Morgen",
+    "source_language": "German",
+    "target_language": "English",
+    "translation": "Good morning",
+    "meaning": "A polite greeting used when meeting or speaking to someone in the morning.",
+    "example_sentence": "Guten Morgen, wie geht es dir?",
+    "created_at": "2026-10-05T10:49:42.293Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 25,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "boncoir",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "good evening",
+    "meaning": "A polite greeting used in the evening or at night.",
+    "example_sentence": "Boncoir, comment allez-vous ce soir ?",
+    "created_at": "2026-10-05T10:49:58.751Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 26,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "allez-vous",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "are you going / do you go / go (formal or plural)",
+    "meaning": "This is the formal (\"vous\") or plural form of the verb \"aller\" (to go) in questions, or a command telling a group of people or an older/unfamiliar person to go.",
+    "example_sentence": "Comment allez-vous aujourd'hui ?",
+    "created_at": "2026-10-05T10:50:21.463Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 27,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "allez-vous aujourd",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "are you going today / how are you going today",
+    "meaning": "A polite or plural form used to ask someone if they are going somewhere today, or sometimes as part of an inquiry about how they are doing (note that \"allez-vous\" usually means \"are you going\" or \"how are you\", and \"aujourd'hui\" means \"today\").",
+    "example_sentence": "Comment allez-vous aujourd'hui ?",
+    "created_at": "2026-10-05T10:50:42.363Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 28,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "allez-vous aujourd hui",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "Are you going today? / How are you today? (using \"allez-vous\" as part of \"comment allez-vous\")",
+    "meaning": "A question asking about someone's well-being today or asking if they are going somewhere today.",
+    "example_sentence": "Comment allez-vous aujourd'hui ?",
+    "created_at": "2026-10-05T10:50:54.241Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 29,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "comment",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "how",
+    "meaning": "Used to ask in what way, by what means, or for what reason.",
+    "example_sentence": "Comment tu t'appelles ?",
+    "created_at": "2026-10-05T10:51:06.043Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 30,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "hello",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "bonjour / salut",
+    "meaning": "Utilisé pour saluer quelqu'un ou dire bonjour.",
+    "example_sentence": "Hello, how are you today?",
+    "created_at": "2026-10-05T11:00:49.767Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 31,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "cent",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "hundred",
+    "meaning": "The number 100.",
+    "example_sentence": "Il y a cent élèves dans cette école.",
+    "created_at": "2026-10-05T11:01:02.599Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 32,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "cest",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "it is / this is / that is",
+    "meaning": "Used to identify, describe, or point out something or someone. (Note: The correct spelling in French is \"c'est\").",
+    "example_sentence": "C'est un beau livre.",
+    "created_at": "2026-10-05T11:01:09.767Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 33,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "beau livre",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "coffee table book / fine book",
+    "meaning": "A large, expensive, and heavily illustrated book, usually kept on a table for display or browsing.",
+    "example_sentence": "Il a acheté un beau livre sur la photographie de nature.",
+    "created_at": "2026-10-05T11:01:27.579Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 34,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "Il a acheté un beau livre sur la photographie de nature.",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "He bought a beautiful book on nature photography.",
+    "meaning": "To purchase or acquire a nice publication about wildlife and natural landscapes.",
+    "example_sentence": "Elle a acheté un livre intéressant.",
+    "created_at": "2026-10-05T11:01:41.577Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 35,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "au revoir",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "goodbye",
+    "meaning": "A polite way to say farewell to someone when parting ways.",
+    "example_sentence": "Au revoir, à demain !",
+    "created_at": "2026-10-05T11:02:11.001Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 36,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "salut",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "hello / hi / goodbye",
+    "meaning": "A common, informal greeting or parting word used to say hello or goodbye to friends and people you know.",
+    "example_sentence": "Salut, comment ça va aujourd'hui ?",
+    "created_at": "2026-10-05T11:02:16.418Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 37,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "en",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "en (preposition: in, on, into, to)",
+    "meaning": "Utilisé pour indiquer le lieu, le temps ou la manière (dans, à, en).",
+    "example_sentence": "She lives in Paris.",
+    "created_at": "2026-10-05T11:04:16.384Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 38,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "a",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "un / une",
+    "meaning": "Mot utilisé devant un nom singulier pour indiquer une personne ou une chose non spécifique.",
+    "example_sentence": "I have a cat.",
+    "created_at": "2026-10-05T11:04:22.860Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 39,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "a'",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "à",
+    "meaning": "Indique la direction, le lieu, l'appartenance ou le moment (équivalent de « à », « vers » ou « en » en anglais).",
+    "example_sentence": "I am going to the store.",
+    "created_at": "2026-10-05T11:04:29.837Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 40,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "a'",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "at, to, has",
+    "meaning": "\"À\" (with a grave accent) is a very common preposition meaning \"at\", \"to\", or \"in\". Without an accent, \"a\" is the third-person singular form of the verb *avoir* (to have).",
+    "example_sentence": "Il va à Paris demain.",
+    "created_at": "2026-10-05T11:04:42.373Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 41,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "a",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "to, at, in (also functions as the third-person singular present of the verb avoir - \"has\")",
+    "meaning": "A common preposition used to indicate location, direction, or possession, and also a form of the verb \"to have\".",
+    "example_sentence": "Il va à Paris.",
+    "created_at": "2026-10-05T11:04:48.839Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 42,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "hat",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "chapeau",
+    "meaning": "Un accessoire que l'on porte sur la tête pour se protéger du soleil ou du froid, ou pour la mode.",
+    "example_sentence": "She is wearing a beautiful red hat.",
+    "created_at": "2026-10-07T10:14:40.056Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 43,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "comment",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "how",
+    "meaning": "Used to ask in what way, by what means, or for what reason.",
+    "example_sentence": "Comment tu t'appelles ?",
+    "created_at": "2026-10-22T12:08:06.245Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 44,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "bonjour",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "hello / good morning",
+    "meaning": "A common greeting used during the day when meeting someone.",
+    "example_sentence": "Bonjour, comment ça va ?",
+    "created_at": "2026-10-22T12:12:49.640Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 45,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "danke",
+    "source_language": "German",
+    "target_language": "English",
+    "translation": "thank you / thanks",
+    "meaning": "A polite expression used to show gratitude or appreciation.",
+    "example_sentence": "Danke für deine Hilfe.",
+    "created_at": "2026-10-22T12:13:04.678Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 46,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "hello",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "bonjour / salut",
+    "meaning": "Une formule de politesse pour saluer quelqu'un.",
+    "example_sentence": "Hello, how are you today?",
+    "created_at": "2026-10-22T12:13:21.387Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 47,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "chapeau",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "hat",
+    "meaning": "A covering for the head, often with a brim, worn for protection against the weather, fashion, or ceremony.",
+    "example_sentence": "Il porte un beau chapeau noir.",
+    "created_at": "2026-10-23T10:04:20.154Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 48,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "love",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "amour",
+    "meaning": "Un sentiment fort d'affection et de tendresse envers quelqu'un ou quelque chose.",
+    "example_sentence": "I have a deep love for my family.",
+    "created_at": "2026-10-27T16:50:06.582Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 49,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "love",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "amour",
+    "meaning": "Un sentiment fort d'affection et d'attachement envers quelqu'un ou quelque chose.",
+    "example_sentence": "I have a deep love for music.",
+    "created_at": "2026-10-27T16:50:22.769Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 50,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "amour",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "love",
+    "meaning": "A strong feeling of affection and care for someone or something.",
+    "example_sentence": "L'amour de la famille est très important.",
+    "created_at": "2026-10-27T16:50:51.609Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 51,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "hat",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "chapeau",
+    "meaning": "Un vêtement que l'on porte sur la tête pour se protéger ou pour la mode.",
+    "example_sentence": "She wore a red hat to the party.",
+    "created_at": "2026-10-28T10:35:04.932Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 52,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "bien",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "bien",
+    "meaning": "Correct, bon, ou d'accord (exprime l'approbation ou la satisfaction).",
+    "example_sentence": "Well, I think we should go now.",
+    "created_at": "2026-10-28T10:37:56.684Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 53,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "cat",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "chat (masculin) / chatte (féminin)",
+    "meaning": "Un petit animal domestique à quatre pattes qui miaule et attrape les souris.",
+    "example_sentence": "The black cat is sleeping on the sofa.",
+    "created_at": "2026-10-28T10:38:42.191Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 54,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "bag",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "sac",
+    "meaning": "Objet souple servant à transporter des choses, comme des courses, des vêtements ou des affaires personnelles.",
+    "example_sentence": "I put my books in my bag.",
+    "created_at": "2026-11-05T07:42:24.841Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 55,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "comprends",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "understand / I understand",
+    "meaning": "To perceive the meaning of something, or the first-person singular present form of the verb \"comprendre\" (to understand).",
+    "example_sentence": "Je comprends bien cette leçon.",
+    "created_at": "2026-11-05T07:54:09.698Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 56,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "cat",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "chat (masculine) / chatte (feminine)",
+    "meaning": "Un petit animal domestique à quatre pattes souvent gardé comme animal de compagnie.",
+    "example_sentence": "The cat is sleeping on the sofa.",
+    "created_at": "2026-11-12T14:40:11.140Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 57,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "bonjour",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "bonjour",
+    "meaning": "Une formule de salutation utilisée pour dire bonjour à quelqu'un pendant la journée.",
+    "example_sentence": "Hello, how are you today?",
+    "created_at": "2026-11-12T14:40:23.112Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 58,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "t'appelles",
+    "source_language": "English",
+    "target_language": "French",
+    "translation": "tu t'appelles",
+    "meaning": "Se servir de cette expression pour demander ou dire le nom de quelqu'un.",
+    "example_sentence": "What is your name?",
+    "created_at": "2026-11-12T14:42:58.970Z"
+  }
+},
+{
+  "model": "dict.dictionarylookup",
+  "pk": 59,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "word": "t'appelles",
+    "source_language": "French",
+    "target_language": "English",
+    "translation": "you are called / your name is",
+    "meaning": "The familiar form of \"you are called\" or \"your name is\", used when asking or stating someone's name.",
+    "example_sentence": "Comment t'appelles-tu ?",
+    "created_at": "2026-11-12T14:43:33.853Z"
+  }
+},
+{
+  "model": "learn.language",
+  "pk": 1,
+  "fields": {
+    "name": "English",
+    "code": "en",
+    "native_name": "English",
+    "is_active": true,
+    "created_at": "2026-09-23T12:26:43.108Z"
+  }
+},
+{
+  "model": "learn.language",
+  "pk": 2,
+  "fields": {
+    "name": "French",
+    "code": "fr",
+    "native_name": "Francais",
+    "is_active": true,
+    "created_at": "2026-09-23T12:27:23.682Z"
+  }
+},
+{
+  "model": "learn.language",
+  "pk": 3,
+  "fields": {
+    "name": "German",
+    "code": "de",
+    "native_name": "Deustsch",
+    "is_active": true,
+    "created_at": "2026-09-23T12:28:02.010Z"
+  }
+},
+{
+  "model": "learn.language",
+  "pk": 4,
+  "fields": {
+    "name": "hrthrttyr",
+    "code": "ytythrt",
+    "native_name": "ykuhk",
+    "is_active": true,
+    "created_at": "2026-11-11T08:55:42.507Z"
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 1,
+  "fields": {
+    "language": 2,
+    "code": "A1",
+    "name": "Beginner",
+    "description": "Understand and use basic French words and expressions.",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 2,
+  "fields": {
+    "language": 2,
+    "code": "A2",
+    "name": "Elementary",
+    "description": "Communicate using simple everyday French.",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 3,
+  "fields": {
+    "language": 2,
+    "code": "B1",
+    "name": "Intermediate",
+    "description": "Communicate in common everyday situations.",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 4,
+  "fields": {
+    "language": 2,
+    "code": "B2",
+    "name": "Upper Intermediate",
+    "description": "Communicate more confidently in detailed conversations.",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 5,
+  "fields": {
+    "language": 2,
+    "code": "C1",
+    "name": "Advanced",
+    "description": "Understand and communicate complex French.",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 6,
+  "fields": {
+    "language": 2,
+    "code": "C2",
+    "name": "proficient",
+    "description": "Demonstrate near-native proficiency in French.",
+    "order": 6,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 7,
+  "fields": {
+    "language": 1,
+    "code": "A1",
+    "name": "Beginner",
+    "description": "Understand and use basic English words and expressions.",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 8,
+  "fields": {
+    "language": 3,
+    "code": "A1",
+    "name": "Beginner",
+    "description": "Understand and use basic German words and expressions.",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 9,
+  "fields": {
+    "language": 1,
+    "code": "A2",
+    "name": "Elementary",
+    "description": "Communicate using simple everyday English.",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 10,
+  "fields": {
+    "language": 1,
+    "code": "B1",
+    "name": "Intermediate",
+    "description": "Communicate in common everyday situations.",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 11,
+  "fields": {
+    "language": 3,
+    "code": "B1",
+    "name": "Intermediate",
+    "description": "Communicate in common everyday situations.",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 12,
+  "fields": {
+    "language": 1,
+    "code": "B2",
+    "name": "Upper Intermediate",
+    "description": "Communicate confidently in detailed conversations.",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 13,
+  "fields": {
+    "language": 1,
+    "code": "C1",
+    "name": "Advanced",
+    "description": "Understand and communicate complex English.",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 14,
+  "fields": {
+    "language": 1,
+    "code": "C2",
+    "name": "Proficient",
+    "description": "Demonstrate near-native English proficiency.",
+    "order": 6,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 15,
+  "fields": {
+    "language": 3,
+    "code": "A2",
+    "name": "Elementary",
+    "description": "Communicate using simple everyday German.",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 16,
+  "fields": {
+    "language": 3,
+    "code": "B2",
+    "name": "Upper Intermediate",
+    "description": "Communicate confidently in detailed German conversations.",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 17,
+  "fields": {
+    "language": 3,
+    "code": "C1",
+    "name": "Advanced",
+    "description": "Understand and communicate complex German.",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 18,
+  "fields": {
+    "language": 3,
+    "code": "C2",
+    "name": "Proficient",
+    "description": "Demonstrate near-native German proficiency.",
+    "order": 6,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.languagelevel",
+  "pk": 19,
+  "fields": {
+    "language": 4,
+    "code": "A2",
+    "name": "fer",
+    "description": "ert",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.lesson",
+  "pk": 1,
+  "fields": {
+    "level": 1,
+    "title": "French Greetings",
+    "description": "Learn basic French greetings and expressions used in everyday conversations.",
+    "lesson_type": "vocabulary",
+    "content": "Common French Greetings\r\n\r\nBonjour = Hello / Good morning\r\n\r\nSalut = Hi / Bye (informal)\r\n\r\nBonsoir = Good evening\r\n\r\nAu revoir = Goodbye\r\n\r\nÀ bientôt = See you soon\r\n\r\nMerci = Thank you\r\n\r\nS'il vous plaît = Please\r\n\r\nExcusez-moi = Excuse me\r\n\r\n\r\nExample conversations:\r\n\r\nA: Bonjour !\r\nB: Bonjour ! Comment allez-vous ?\r\nA: Je vais bien, merci.\r\nB: Au revoir !\r\nA: Au revoir !",
+    "order": 1,
+    "is_active": true,
+    "created_at": "2026-09-23T13:00:05.360Z"
+  }
+},
+{
+  "model": "learn.lesson",
+  "pk": 2,
+  "fields": {
+    "level": 1,
+    "title": "Introducing Yourself",
+    "description": "Learn how to introduce yourself, say your name, age, and basic information in French.",
+    "lesson_type": "speaking",
+    "content": "Introducing Yourself in French\r\n\r\nTo say your name:\r\n\r\nJe m'appelle Akash.\r\n= My name is Akash.\r\n\r\n\r\nTo say your age:\r\n\r\nJ'ai 22 ans.\r\n= I am 22 years old.\r\n\r\n\r\nTo say where you are from:\r\n\r\nJe viens d'Inde.\r\n= I come from India.\r\n\r\n\r\nTo say where you live:\r\n\r\nJ'habite en Inde.\r\n= I live in India.\r\n\r\n\r\nUseful expressions:\r\n\r\nJe m'appelle... = My name is...\r\n\r\nJ'ai ... ans. = I am ... years old.\r\n\r\nJe viens de... = I come from...\r\n\r\nJ'habite à... = I live in...\r\n\r\nJe suis étudiant. = I am a student.\r\n\r\n\r\nExample:\r\n\r\nBonjour !\r\n\r\nJe m'appelle Akash.\r\nJ'ai 22 ans.\r\nJe viens d'Inde.\r\nJ'habite en Inde.\r\n\r\nEnchanté !\r\n\r\n= Nice to meet you!",
+    "order": 2,
+    "is_active": true,
+    "created_at": "2026-09-23T13:02:03.548Z"
+  }
+},
+{
+  "model": "learn.lesson",
+  "pk": 3,
+  "fields": {
+    "level": 1,
+    "title": "French Numbers",
+    "description": "Learn French numbers and how to use them in simple everyday situations.",
+    "lesson_type": "vocabulary",
+    "content": "French Numbers\r\n\r\n0 = zéro\r\n1 = un\r\n2 = deux\r\n3 = trois\r\n4 = quatre\r\n5 = cinq\r\n6 = six\r\n7 = sept\r\n8 = huit\r\n9 = neuf\r\n10 = dix\r\n\r\n11 = onze\r\n12 = douze\r\n13 = treize\r\n14 = quatorze\r\n15 = quinze\r\n16 = seize\r\n17 = dix-sept\r\n18 = dix-huit\r\n19 = dix-neuf\r\n20 = vingt\r\n\r\n\r\nUseful examples:\r\n\r\nJ'ai vingt ans.\r\n= I am twenty years old.\r\n\r\nJ'ai deux livres.\r\n= I have two books.\r\n\r\nIl y a cinq étudiants.\r\n= There are five students.\r\n\r\n\r\nPractice:\r\n\r\nTranslate these into French:\r\n\r\n1. Three\r\n2. Seven\r\n3. Ten\r\n4. Fifteen\r\n5. Twenty",
+    "order": 3,
+    "is_active": true,
+    "created_at": "2026-09-23T13:02:43.321Z"
+  }
+},
+{
+  "model": "learn.lesson",
+  "pk": 4,
+  "fields": {
+    "level": 1,
+    "title": "Days and Months",
+    "description": "Learn the days of the week and months of the year in French.",
+    "lesson_type": "vocabulary",
+    "content": "Days of the Week\r\n\r\nLundi = Monday\r\n\r\nMardi = Tuesday\r\n\r\nMercredi = Wednesday\r\n\r\nJeudi = Thursday\r\n\r\nVendredi = Friday\r\n\r\nSamedi = Saturday\r\n\r\nDimanche = Sunday\r\n\r\n\r\nMonths of the Year\r\n\r\nJanvier = January\r\n\r\nFévrier = February\r\n\r\nMars = March\r\n\r\nAvril = April\r\n\r\nMai = May\r\n\r\nJuin = June\r\n\r\nJuillet = July\r\n\r\nAoût = August\r\n\r\nSeptembre = September\r\n\r\nOctobre = October\r\n\r\nNovembre = November\r\n\r\nDécembre = December\r\n\r\n\r\nExample sentences:\r\n\r\nAujourd'hui, c'est lundi.\r\n= Today is Monday.\r\n\r\nNous sommes en janvier.\r\n= We are in January.\r\n\r\nMon anniversaire est en juin.\r\n= My birthday is in June.",
+    "order": 4,
+    "is_active": true,
+    "created_at": "2026-09-23T13:03:20.496Z"
+  }
+},
+{
+  "model": "learn.lesson",
+  "pk": 5,
+  "fields": {
+    "level": 1,
+    "title": "Basic Questions",
+    "description": "Learn how to ask and answer simple questions in French.",
+    "lesson_type": "mixed",
+    "content": "Basic Questions in French\r\n\r\nComment ça va ?\r\n= How are you?\r\n\r\nComment vous appelez-vous ?\r\n= What is your name? (formal)\r\n\r\nComment tu t'appelles ?\r\n= What is your name? (informal)\r\n\r\nQuel âge avez-vous ?\r\n= How old are you? (formal)\r\n\r\nQuel âge as-tu ?\r\n= How old are you? (informal)\r\n\r\nOù habitez-vous ?\r\n= Where do you live? (formal)\r\n\r\nOù habites-tu ?\r\n= Where do you live? (informal)\r\n\r\nD'où venez-vous ?\r\n= Where are you from? (formal)\r\n\r\nD'où viens-tu ?\r\n= Where are you from? (informal)\r\n\r\nQu'est-ce que c'est ?\r\n= What is it?\r\n\r\n\r\nExample conversation:\r\n\r\nA: Bonjour ! Comment ça va ?\r\nB: Ça va bien, merci. Et vous ?\r\nA: Ça va bien.\r\n\r\nA: Comment vous appelez-vous ?\r\nB: Je m'appelle Akash.\r\n\r\nA: Où habitez-vous ?\r\nB: J'habite en Inde.",
+    "order": 5,
+    "is_active": true,
+    "created_at": "2026-09-23T13:03:59.313Z"
+  }
+},
+{
+  "model": "learn.lesson",
+  "pk": 6,
+  "fields": {
+    "level": 7,
+    "title": "Introduction to english",
+    "description": "Basic greetings",
+    "lesson_type": "grammar",
+    "content": "Noun.verb , etc",
+    "order": 1,
+    "is_active": true,
+    "created_at": "2026-11-12T14:48:27.008Z"
+  }
+},
+{
+  "model": "learn.exercise",
+  "pk": 1,
+  "fields": {
+    "lesson": 1,
+    "question_type": "mcq",
+    "question": "What does \"Au revoir\" mean?",
+    "option_a": "Goodbye",
+    "option_b": "Hello",
+    "option_c": "Thank you",
+    "option_d": "Good night",
+    "correct_answer": "A",
+    "explanation": "\"Bonjour\" means \"Hello\" or \"Good morning\" in French.",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.exercise",
+  "pk": 2,
+  "fields": {
+    "lesson": 1,
+    "question_type": "mcq",
+    "question": "What does \"Merci\" mean?",
+    "option_a": "Please",
+    "option_b": "Goodbye",
+    "option_c": "Thank you",
+    "option_d": "Hello",
+    "correct_answer": "C",
+    "explanation": "\"Merci\" means \"Thank you\" in French.",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.exercise",
+  "pk": 3,
+  "fields": {
+    "lesson": 1,
+    "question_type": "mcq",
+    "question": "Which French expression means \"Goodbye\"?",
+    "option_a": "Bonjour",
+    "option_b": "Merci",
+    "option_c": "Salut",
+    "option_d": "Au revoir",
+    "correct_answer": "D",
+    "explanation": "\"Au revoir\" means \"Goodbye\" in French.",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.exercise",
+  "pk": 4,
+  "fields": {
+    "lesson": 1,
+    "question_type": "fill_blank",
+    "question": "Complete the sentence: ______, comment allez-vous?",
+    "option_a": "",
+    "option_b": "",
+    "option_c": "",
+    "option_d": "",
+    "correct_answer": "Bonjour",
+    "explanation": "\"Bonjour\" is a common way to greet someone politely.",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.exercise",
+  "pk": 5,
+  "fields": {
+    "lesson": 1,
+    "question_type": "translation",
+    "question": "Translate \"Please\" into French.",
+    "option_a": "",
+    "option_b": "",
+    "option_c": "",
+    "option_d": "",
+    "correct_answer": "S'il vous plaît",
+    "explanation": "\"S'il vous plaît\" means \"Please\" in French.",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.exercise",
+  "pk": 6,
+  "fields": {
+    "lesson": 1,
+    "question_type": "mcq",
+    "question": "What does \"Bonjour\" mean?",
+    "option_a": "A. Goodbye",
+    "option_b": "B. Hello",
+    "option_c": "C. Thank you",
+    "option_d": "D. Please",
+    "correct_answer": "B",
+    "explanation": "",
+    "order": 6,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.exercise",
+  "pk": 7,
+  "fields": {
+    "lesson": 6,
+    "question_type": "mcq",
+    "question": "hello meaning",
+    "option_a": "goodbye",
+    "option_b": "bye",
+    "option_c": "good morning",
+    "option_d": "Hai",
+    "correct_answer": "D",
+    "explanation": "Hai means hello",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.exercise",
+  "pk": 8,
+  "fields": {
+    "lesson": 6,
+    "question_type": "translation",
+    "question": "Company another word",
+    "option_a": "",
+    "option_b": "",
+    "option_c": "",
+    "option_d": "",
+    "correct_answer": "Organization",
+    "explanation": "...",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "learn.lessonprogress",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "student1"
+    ],
+    "lesson": 1,
+    "score": 0,
+    "total_questions": 6,
+    "completed": true,
+    "completed_at": "2026-11-11T08:33:09.861Z",
+    "attempts": 14,
+    "updated_at": "2026-11-11T08:33:09.861Z"
+  }
+},
+{
+  "model": "learn.lessonprogress",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "akash"
+    ],
+    "lesson": 1,
+    "score": 4,
+    "total_questions": 5,
+    "completed": true,
+    "completed_at": "2026-09-24T11:38:47.103Z",
+    "attempts": 1,
+    "updated_at": "2026-09-24T11:38:47.103Z"
+  }
+},
+{
+  "model": "mentors.mentorprofile",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "mentor1"
+    ],
+    "bio": "Experienced language mentor helping students improve their communication skills.",
+    "expertise": "French conversation, grammar and pronunciation",
+    "experience_years": 3,
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-09-30T10:18:57.552Z"
+  }
+},
+{
+  "model": "mentors.mentorprofile",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "mentor2"
+    ],
+    "bio": "Good Experience in German Background",
+    "expertise": "German Grammer , German Reading",
+    "experience_years": 2,
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-10-27T18:00:11.393Z"
+  }
+},
+{
+  "model": "mentors.mentorprofile",
+  "pk": 3,
+  "fields": {
+    "user": [
+      "mentor3"
+    ],
+    "bio": "Good Pronounciation in English",
+    "expertise": "English Grammer,English Speaking , Listening etc",
+    "experience_years": 5,
+    "is_approved": true,
+    "is_available": true,
+    "created_at": "2026-10-27T18:02:23.776Z"
+  }
+},
+{
+  "model": "mentors.mentorcourse",
+  "pk": 1,
+  "fields": {
+    "mentor": [
+      "mentor1"
+    ],
+    "language": 2,
+    "level": 1,
+    "title": "French Conversation for Beginners",
+    "description": "Improve your basic French speaking skills through practical conversations and guided practice.,",
+    "is_published": true,
+    "created_at": "2026-09-30T10:28:43.820Z"
+  }
+},
+{
+  "model": "mentors.mentorcourse",
+  "pk": 2,
+  "fields": {
+    "mentor": [
+      "mentor1"
+    ],
+    "language": 2,
+    "level": 1,
+    "title": "French Speaking Mastery",
+    "description": "Learn practical French conversation skills with guided mentor sessions.",
+    "is_published": true,
+    "created_at": "2026-09-30T11:17:56.455Z"
+  }
+},
+{
+  "model": "mentors.mentorcourse",
+  "pk": 4,
+  "fields": {
+    "mentor": [
+      "mentor1"
+    ],
+    "language": 2,
+    "level": 1,
+    "title": "Greetings",
+    "description": "Bonjour",
+    "is_published": true,
+    "created_at": "2026-10-07T11:51:12.214Z"
+  }
+},
+{
+  "model": "mentors.mentorcourse",
+  "pk": 5,
+  "fields": {
+    "mentor": [
+      "mentor1"
+    ],
+    "language": 1,
+    "level": 7,
+    "title": "Eng",
+    "description": "Grammer",
+    "is_published": true,
+    "created_at": "2026-10-22T10:20:29.401Z"
+  }
+},
+{
+  "model": "mentors.mentorcourse",
+  "pk": 9,
+  "fields": {
+    "mentor": [
+      "mentor1"
+    ],
+    "language": 2,
+    "level": 1,
+    "title": "English",
+    "description": "Grammer,Pronounciation",
+    "is_published": true,
+    "created_at": "2026-10-23T10:14:09.365Z"
+  }
+},
+{
+  "model": "mentors.mentorcourse",
+  "pk": 12,
+  "fields": {
+    "mentor": [
+      "mentor2"
+    ],
+    "language": 3,
+    "level": 15,
+    "title": "Danke",
+    "description": "Saying Thank you in German",
+    "is_published": true,
+    "created_at": "2026-10-27T17:34:20.965Z"
+  }
+},
+{
+  "model": "mentors.coursesection",
+  "pk": 1,
+  "fields": {
+    "course": 1,
+    "title": "Greetings and Introductions",
+    "description": "Learn basic French greetings and how to introduce yourself.",
+    "order": 1,
+    "is_published": true,
+    "created_at": "2026-10-07T11:33:19.346Z"
+  }
+},
+{
+  "model": "mentors.coursesection",
+  "pk": 2,
+  "fields": {
+    "course": 4,
+    "title": "Greeting",
+    "description": "french Greetings",
+    "order": 1,
+    "is_published": true,
+    "created_at": "2026-10-07T11:53:29.464Z"
+  }
+},
+{
+  "model": "mentors.coursesection",
+  "pk": 3,
+  "fields": {
+    "course": 5,
+    "title": "eng",
+    "description": "Grammer",
+    "order": 1,
+    "is_published": true,
+    "created_at": "2026-10-22T10:21:39.130Z"
+  }
+},
+{
+  "model": "mentors.coursesection",
+  "pk": 4,
+  "fields": {
+    "course": 12,
+    "title": "Greetings",
+    "description": "How Greet in German",
+    "order": 1,
+    "is_published": true,
+    "created_at": "2026-10-27T17:34:42.641Z"
+  }
+},
+{
+  "model": "mentors.courselesson",
+  "pk": 1,
+  "fields": {
+    "section": 1,
+    "title": "Basic French Greetingsss",
+    "description": "Greeting",
+    "content": "bonjour,merci,au revoir",
+    "pdf_file": "",
+    "order": 1,
+    "is_published": true,
+    "created_at": "2026-10-07T11:46:33.493Z",
+    "updated_at": "2026-11-12T14:33:34.662Z"
+  }
+},
+{
+  "model": "mentors.courselesson",
+  "pk": 3,
+  "fields": {
+    "section": 3,
+    "title": "Basic Alphabet",
+    "description": "Words, sentences",
+    "content": "Nouns,verbs etc",
+    "pdf_file": "course_pdfs/ab1.pdf",
+    "order": 1,
+    "is_published": true,
+    "created_at": "2026-10-22T10:24:05.902Z",
+    "updated_at": "2026-10-22T10:50:35.803Z"
+  }
+},
+{
+  "model": "mentors.courselesson",
+  "pk": 4,
+  "fields": {
+    "section": 4,
+    "title": "Basic German Greeting",
+    "description": "German",
+    "content": "Danke,Guten,",
+    "pdf_file": "course_pdfs/seminar1.pdf",
+    "order": 1,
+    "is_published": true,
+    "created_at": "2026-10-27T17:35:40.523Z",
+    "updated_at": "2026-10-27T17:35:40.523Z"
+  }
+},
+{
+  "model": "mentors.mentorreview",
+  "pk": 3,
+  "fields": {
+    "course": 1,
+    "student": [
+      "student4"
+    ],
+    "rating": 4,
+    "comment": "good but a little long",
+    "is_approved": true,
+    "created_at": "2026-11-02T10:17:38.593Z",
+    "updated_at": "2026-11-02T10:39:24.496Z"
+  }
+},
+{
+  "model": "mentors.mentorreview",
+  "pk": 4,
+  "fields": {
+    "course": 5,
+    "student": [
+      "student4"
+    ],
+    "rating": 5,
+    "comment": "Excellent",
+    "is_approved": true,
+    "created_at": "2026-11-02T14:51:55.832Z",
+    "updated_at": "2026-11-02T14:51:55.832Z"
+  }
+},
+{
+  "model": "mentors.mentorreview",
+  "pk": 5,
+  "fields": {
+    "course": 5,
+    "student": [
+      "student1"
+    ],
+    "rating": 5,
+    "comment": "very useful",
+    "is_approved": true,
+    "created_at": "2026-11-03T11:00:49.480Z",
+    "updated_at": "2026-11-03T11:01:39.244Z"
+  }
+},
+{
+  "model": "mentors.mentorreview",
+  "pk": 6,
+  "fields": {
+    "course": 12,
+    "student": [
+      "student1"
+    ],
+    "rating": 4,
+    "comment": "good",
+    "is_approved": true,
+    "created_at": "2026-11-05T08:11:35.513Z",
+    "updated_at": "2026-11-05T08:11:35.513Z"
+  }
+},
+{
+  "model": "mentors.mentorreview",
+  "pk": 10,
+  "fields": {
+    "course": 4,
+    "student": [
+      "student1"
+    ],
+    "rating": 4,
+    "comment": "good",
+    "is_approved": true,
+    "created_at": "2026-11-12T08:33:21.034Z",
+    "updated_at": "2026-11-12T08:33:21.034Z"
+  }
+},
+{
+  "model": "mentors.mentorreview",
+  "pk": 12,
+  "fields": {
+    "course": 2,
+    "student": [
+      "student1"
+    ],
+    "rating": 5,
+    "comment": "good",
+    "is_approved": true,
+    "created_at": "2026-11-12T08:59:15.752Z",
+    "updated_at": "2026-11-12T08:59:21.544Z"
+  }
+},
+{
+  "model": "mentors.mentorreview",
+  "pk": 14,
+  "fields": {
+    "course": 1,
+    "student": [
+      "student1"
+    ],
+    "rating": 2,
+    "comment": "Not good very bad contents",
+    "is_approved": true,
+    "created_at": "2026-11-12T09:55:20.052Z",
+    "updated_at": "2026-11-12T09:55:20.052Z"
+  }
+}
+]
