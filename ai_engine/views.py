@@ -342,6 +342,7 @@ def audio_speak(request, conversation_id):
             )
 
         # Generate audio from the same reply text.
+        # Generate audio from the same reply text.
         audio_response = client.models.generate_content(
             model="gemini-3.8-flash-tts",
             contents=(
@@ -351,13 +352,13 @@ def audio_speak(request, conversation_id):
             ),
             config=types.GenerateContentConfig(
                 response_modalities=["AUDIO"],
-                speech_config=types.SpeechConfig(
-                    voice_config=types.VoiceConfig(
-                        prebuilt_voice_config=types.PrebuiltVoiceConfig(
-                            voice_name="Kore"
-                        )
-                    )
-                )
+                speech_config={
+                    "voice_config": {
+                        "prebuilt_voice_config": {
+                            "voice_name": "Kore"
+                        }
+                    }
+                }
             )
         )
 
