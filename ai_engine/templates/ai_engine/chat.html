@@ -668,6 +668,37 @@ a:focus-visible,
 .dictionary-empty { text-align: center; color: var(--muted); padding: 0.8rem 0; }
 .dictionary-empty .empty-icon { font-size: 1.8rem; margin-bottom: 0.3rem; color: var(--brand); }
 
+/* dictionary: listen (text-to-speech) buttons */
+.dict-row { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.dict-searched { margin: 0.3rem 0 0.4rem; color: var(--muted); font-size: 0.92rem; }
+.dict-searched strong { color: var(--ink); }
+.dict-label-row { display: flex; align-items: center; gap: 0.5rem; }
+
+.dict-listen-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    border: 1px solid var(--line);
+    background: var(--brand-tint);
+    color: var(--brand);
+    border-radius: 999px;
+    padding: 0.25rem 0.7rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.dict-listen-btn:hover,
+.dict-listen-btn:focus-visible,
+.dict-listen-btn.is-playing { background: var(--brand); color: #fff; }
+
+.dict-listen-btn.icon-only { width: 2rem; height: 2rem; padding: 0; flex-shrink: 0; }
+.dict-listen-btn.small { width: 1.7rem; height: 1.7rem; font-size: 0.8rem; }
+.dict-listen-all { margin-top: 0.8rem; }
+
 @media (max-width: 768px) {
     .chat-body { height: 420px; padding: 1rem; }
     .message-wrapper { max-width: 88%; }
@@ -1189,20 +1220,58 @@ a:focus-visible,
 
                 dictionaryResult.innerHTML = `
                     <div>
-                        <div class="dictionary-word">${escapeHtml(data.word)}</div>
+                        <div class="dict-row">
+                            <div class="dictionary-word" id="dictResTranslation">${escapeHtml(data.translation)}</div>
+                            <button type="button" class="dict-listen-btn icon-only"
+                                    data-speak-target="dictResTranslation"
+                                    data-lang="${escapeHtml(data.target_language)}"
+                                    aria-label="Listen to the translation">
+                                <i class="bi bi-volume-up-fill"></i>
+                            </button>
+                        </div>
+
+                        <div class="dict-row dict-searched">
+                            <span>Searched word:</span>
+                            <strong id="dictResWord">${escapeHtml(data.word)}</strong>
+                            <button type="button" class="dict-listen-btn icon-only small"
+                                    data-speak-target="dictResWord"
+                                    data-lang="${escapeHtml(data.source_language)}"
+                                    aria-label="Listen to the searched word">
+                                <i class="bi bi-volume-up-fill"></i>
+                            </button>
+                        </div>
 
                         <div class="dictionary-direction">
                             ${escapeHtml(data.source_language)} → ${escapeHtml(data.target_language)}
                         </div>
 
-                        <div class="dictionary-label">Translation</div>
-                        <div class="dictionary-value">${escapeHtml(data.translation)}</div>
+                        <div class="dict-listen-all">
+                            <button type="button" class="dict-listen-btn" id="dictListenAllBtn">
+                                <i class="bi bi-play-circle-fill"></i> Listen to everything
+                            </button>
+                        </div>
 
-                        <div class="dictionary-label">Meaning</div>
-                        <div class="dictionary-value">${escapeHtml(data.meaning)}</div>
+                        <div class="dict-label-row dictionary-label">
+                            <span>Meaning</span>
+                            <button type="button" class="dict-listen-btn icon-only small"
+                                    data-speak-target="dictResMeaning"
+                                    data-lang="${escapeHtml(data.target_language)}"
+                                    aria-label="Listen to the meaning">
+                                <i class="bi bi-volume-up-fill"></i>
+                            </button>
+                        </div>
+                        <div class="dictionary-value" id="dictResMeaning">${escapeHtml(data.meaning)}</div>
 
-                        <div class="dictionary-label">Example</div>
-                        <div class="dictionary-value">${escapeHtml(data.example_sentence)}</div>
+                        <div class="dict-label-row dictionary-label">
+                            <span>Example</span>
+                            <button type="button" class="dict-listen-btn icon-only small"
+                                    data-speak-target="dictResExample"
+                                    data-lang="${escapeHtml(data.source_language)}"
+                                    aria-label="Listen to the example sentence">
+                                <i class="bi bi-volume-up-fill"></i>
+                            </button>
+                        </div>
+                        <div class="dictionary-value" id="dictResExample">${escapeHtml(data.example_sentence)}</div>
                     </div>
                 `;
 
@@ -1222,6 +1291,109 @@ a:focus-visible,
             dictionarySearchBtn.innerHTML = '<i class="bi bi-search me-1"></i> Look Up';
 
         }
+
+
+        /* DICTIONARY: LISTEN (TEXT-TO-SPEECH) */
+
+        const DICT_TTS_URL = "{% url 'dictionary_tts' %}";
+        const DICT_LANG_CODES = { "English": "en-US", "French": "fr-FR", "German": "de-DE" };
+        const dictAudioCache = {};
+        let dictCurrentAudio = null;
+        let dictActiveButton = null;
+        let dictQueueToken = 0;
+
+        function dictClearPlaying() {
+            document.querySelectorAll(".dict-listen-btn.is-playing").forEach(b => b.classList.remove("is-playing"));
+            dictActiveButton = null;
+        }
+
+        function dictStopAll() {
+            dictQueueToken++;
+            if (window.speechSynthesis) window.speechSynthesis.cancel();
+            if (dictCurrentAudio) {
+                dictCurrentAudio.onended = null;
+                dictCurrentAudio.pause();
+                dictCurrentAudio = null;
+            }
+            dictClearPlaying();
+        }
+
+        function dictBrowserFallback(text, languageName, onEnd) {
+            if (!window.speechSynthesis) { onEnd(); return; }
+            const code = DICT_LANG_CODES[languageName] || "en-US";
+            const utter = new SpeechSynthesisUtterance(text);
+            utter.lang = code;
+            const prefix = code.split("-")[0];
+            const voice = window.speechSynthesis.getVoices()
+                .find(v => v.lang.toLowerCase().startsWith(prefix));
+            if (voice) utter.voice = voice;
+            utter.rate = 0.9;
+            utter.onend = onEnd;
+            utter.onerror = onEnd;
+            window.speechSynthesis.speak(utter);
+        }
+
+        async function dictSpeakOne(text, languageName, onEnd) {
+            const key = languageName + "|" + text;
+            try {
+                if (!dictAudioCache[key]) {
+                    const url = DICT_TTS_URL
+                        + "?v=2&language=" + encodeURIComponent(languageName)
+                        + "&text=" + encodeURIComponent(text);
+                    const res = await fetch(url, { credentials: "same-origin" });
+                    if (!res.ok) throw new Error("TTS failed: " + res.status);
+                    dictAudioCache[key] = URL.createObjectURL(await res.blob());
+                }
+                const audio = new Audio(dictAudioCache[key]);
+                dictCurrentAudio = audio;
+                audio.onended = onEnd;
+                audio.onerror = onEnd;
+                await audio.play();
+            } catch (err) {
+                console.warn("Server audio failed, using browser voice:", err);
+                dictBrowserFallback(text, languageName, onEnd);
+            }
+        }
+
+        function dictSpeakItems(items, button) {
+            const wasActive = (button === dictActiveButton);
+            dictStopAll();
+            if (wasActive) return;
+
+            const token = ++dictQueueToken;
+            dictActiveButton = button;
+            button.classList.add("is-playing");
+
+            let index = 0;
+            function next() {
+                if (token !== dictQueueToken) return;
+                if (index >= items.length) { dictClearPlaying(); return; }
+                const item = items[index++];
+                dictSpeakOne(item.text, item.lang, next);
+            }
+            next();
+        }
+
+        function dictTextFor(btn) {
+            const el = document.getElementById(btn.dataset.speakTarget);
+            return el ? el.innerText.trim() : "";
+        }
+
+        dictionaryResult.addEventListener("click", function (event) {
+            const btn = event.target.closest(".dict-listen-btn");
+            if (!btn) return;
+
+            if (btn.id === "dictListenAllBtn") {
+                const items = Array.from(dictionaryResult.querySelectorAll("[data-speak-target]"))
+                    .map(b => ({ text: dictTextFor(b), lang: b.dataset.lang }))
+                    .filter(i => i.text);
+                dictSpeakItems(items, btn);
+                return;
+            }
+
+            const text = dictTextFor(btn);
+            if (text) dictSpeakItems([{ text: text, lang: btn.dataset.lang }], btn);
+        });
 
 
         /* ESCAPE HTML */
@@ -1276,6 +1448,7 @@ a:focus-visible,
         const dictionaryModal = document.getElementById("dictionaryModal");
 
         dictionaryModal.addEventListener("hidden.bs.modal", function () {
+            dictStopAll();
             dictionaryWord.value = "";
             dictionaryResult.innerHTML = EMPTY_DICTIONARY_HTML;
         });

@@ -30,5 +30,10 @@ urlpatterns = [
         views.dictionary_api,
         name='dictionary_api'
     ),
+    path(
+        'tts/',
+        views.dictionary_tts,
+        name='dictionary_tts'
+    ),
 
 ]

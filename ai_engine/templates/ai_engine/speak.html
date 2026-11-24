@@ -654,6 +654,36 @@ a:focus-visible,
 #dictionaryResult strong { font-family: var(--font-display); font-size: 1.3rem; }
 #dictionaryResult p { margin: 0.4rem 0 0; }
 
+/* dictionary: listen (text-to-speech) buttons */
+.dict-row { display: flex; align-items: center; gap: 0.6rem; flex-wrap: wrap; }
+.dict-searched { margin: 0.3rem 0 0.6rem; color: var(--muted); font-size: 0.92rem; }
+.dict-searched .dict-searched-word { color: var(--ink); font-weight: 700; }
+.dict-label { font-size: 0.8rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; margin-top: 0.9rem; }
+
+.dict-listen-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    border: 1px solid var(--line);
+    background: var(--brand-tint);
+    color: var(--brand);
+    border-radius: 999px;
+    padding: 0.25rem 0.7rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.dict-listen-btn:hover,
+.dict-listen-btn:focus-visible,
+.dict-listen-btn.is-playing { background: var(--brand); color: #fff; }
+
+.dict-listen-btn.icon-only { width: 2rem; height: 2rem; padding: 0; flex-shrink: 0; }
+.dict-listen-btn.small { width: 1.7rem; height: 1.7rem; font-size: 0.8rem; }
+
 @media (max-width: 650px) {
     .lang-grid { grid-template-columns: 1fr; }
     .dictionary-langs { grid-template-columns: 1fr; }
@@ -1096,6 +1126,135 @@ a:focus-visible,
         }
     });
 
+    // Dictionary: listen (text-to-speech). Every part is spoken in its own language.
+    const DICT_TTS_URL = "{% url 'dictionary_tts' %}";
+    const DICT_LANG_CODES = { "English": "en-US", "French": "fr-FR", "German": "de-DE" };
+    const dictAudioCache = {};
+    let dictCurrentAudio = null;
+    let dictActiveButton = null;
+    let dictQueueToken = 0;
+
+    function dictClearPlaying() {
+        document.querySelectorAll(".dict-listen-btn.is-playing")
+            .forEach(b => b.classList.remove("is-playing"));
+        dictActiveButton = null;
+    }
+
+    function dictStopAll() {
+        dictQueueToken++;
+        if (window.speechSynthesis) window.speechSynthesis.cancel();
+        if (dictCurrentAudio) {
+            dictCurrentAudio.onended = null;
+            dictCurrentAudio.pause();
+            dictCurrentAudio = null;
+        }
+        dictClearPlaying();
+    }
+
+    function dictBrowserFallback(text, languageName, onEnd) {
+        if (!window.speechSynthesis) { onEnd(); return; }
+        const code = DICT_LANG_CODES[languageName] || "en-US";
+        const utter = new SpeechSynthesisUtterance(text);
+        utter.lang = code;
+        const prefix = code.split("-")[0];
+        const voice = window.speechSynthesis.getVoices()
+            .find(v => v.lang.toLowerCase().startsWith(prefix));
+        if (voice) utter.voice = voice;
+        utter.rate = 0.9;
+        utter.onend = onEnd;
+        utter.onerror = onEnd;
+        window.speechSynthesis.speak(utter);
+    }
+
+    async function dictSpeakOne(text, languageName, onEnd) {
+        const key = languageName + "|" + text;
+        try {
+            if (!dictAudioCache[key]) {
+                const url = DICT_TTS_URL
+                    + "?v=2&language=" + encodeURIComponent(languageName)
+                    + "&text=" + encodeURIComponent(text);
+                const res = await fetch(url, { credentials: "same-origin" });
+                if (!res.ok) throw new Error("TTS failed: " + res.status);
+                dictAudioCache[key] = URL.createObjectURL(await res.blob());
+            }
+            const audio = new Audio(dictAudioCache[key]);
+            dictCurrentAudio = audio;
+            audio.onended = onEnd;
+            audio.onerror = onEnd;
+            await audio.play();
+        } catch (err) {
+            console.warn("Server audio failed, using browser voice:", err);
+            dictBrowserFallback(text, languageName, onEnd);
+        }
+    }
+
+    function dictSpeakItems(items, button) {
+        const wasActive = (button === dictActiveButton);
+        dictStopAll();
+        if (wasActive) return;
+
+        const token = ++dictQueueToken;
+        dictActiveButton = button;
+        button.classList.add("is-playing");
+
+        let index = 0;
+        function next() {
+            if (token !== dictQueueToken) return;
+            if (index >= items.length) { dictClearPlaying(); return; }
+            const item = items[index++];
+            dictSpeakOne(item.text, item.lang, next);
+        }
+        next();
+    }
+
+    function dictTextFor(btn) {
+        const el = document.getElementById(btn.dataset.speakTarget);
+        return el ? el.textContent.trim() : "";
+    }
+
+    function makeListenButton(targetId, language, label, small) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "dict-listen-btn icon-only" + (small ? " small" : "");
+        btn.dataset.speakTarget = targetId;
+        btn.dataset.lang = language;
+        btn.setAttribute("aria-label", label);
+        btn.innerHTML = '<i class="bi bi-volume-up-fill"></i>';
+        return btn;
+    }
+
+    function appendSection(labelText, text, targetId, language, buttonLabel) {
+        const labelRow = document.createElement("div");
+        labelRow.className = "dict-row dict-label";
+        const labelSpan = document.createElement("span");
+        labelSpan.textContent = labelText;
+        labelRow.appendChild(labelSpan);
+        labelRow.appendChild(makeListenButton(targetId, language, buttonLabel, true));
+        dictionaryResult.appendChild(labelRow);
+
+        const p = document.createElement("p");
+        p.id = targetId;
+        p.textContent = text;
+        dictionaryResult.appendChild(p);
+    }
+
+    document.getElementById("dictionaryResult").addEventListener("click", event => {
+        const btn = event.target.closest(".dict-listen-btn");
+        if (!btn) return;
+
+        if (btn.id === "dictListenAllBtn") {
+            const items = Array.from(
+                document.getElementById("dictionaryResult").querySelectorAll("[data-speak-target]")
+            ).map(b => ({ text: dictTextFor(b), lang: b.dataset.lang }))
+             .filter(i => i.text);
+            dictSpeakItems(items, btn);
+            return;
+        }
+
+        const text = dictTextFor(btn);
+        if (text) dictSpeakItems([{ text: text, lang: btn.dataset.lang }], btn);
+    });
+
     // Dictionary API: send the fields expected by the existing Django endpoint.
     const dictionaryForm = document.getElementById("dictionaryForm");
     const dictionaryResult = document.getElementById("dictionaryResult");
@@ -1131,31 +1290,64 @@ a:focus-visible,
             }
 
             dictionaryResult.replaceChildren();
+            dictStopAll();
 
-            const title = document.createElement("strong");
-            title.textContent = `${data.word || word}`;
-            dictionaryResult.appendChild(title);
+            const translationText = data.translation || data.translated_word || "";
 
-            const translation = document.createElement("p");
-            translation.textContent =
-                `Translation: ${data.translation || data.translated_word || "Not provided"}`;
-            dictionaryResult.appendChild(translation);
-
-            if (data.meaning) {
-                const meaning = document.createElement("p");
-                meaning.textContent = `Meaning: ${data.meaning}`;
-                dictionaryResult.appendChild(meaning);
-            }
-
-            if (data.example_sentence) {
-                const example = document.createElement("p");
-                example.textContent = `Example: ${data.example_sentence}`;
-                dictionaryResult.appendChild(example);
-            }
-
-            if (!data.translation && !data.translated_word &&
-                !data.meaning && !data.example_sentence) {
+            if (!translationText && !data.meaning && !data.example_sentence) {
                 dictionaryResult.textContent = JSON.stringify(data, null, 2);
+            } else {
+                const sourceLang = data.source_language ||
+                    document.getElementById("sourceLanguage").value;
+                const targetLang = data.target_language ||
+                    document.getElementById("targetLanguage").value;
+
+                // Main heading: the translation + speaker
+                const headRow = document.createElement("div");
+                headRow.className = "dict-row";
+                const title = document.createElement("strong");
+                title.id = "dictResTranslation";
+                title.textContent = translationText || (data.word || word);
+                headRow.appendChild(title);
+                headRow.appendChild(makeListenButton(
+                    "dictResTranslation", translationText ? targetLang : sourceLang,
+                    "Listen to the translation", false));
+                dictionaryResult.appendChild(headRow);
+
+                // Searched word (small) + speaker
+                const searchedRow = document.createElement("div");
+                searchedRow.className = "dict-row dict-searched";
+                const searchedLabel = document.createElement("span");
+                searchedLabel.textContent = "Searched word:";
+                const searchedWord = document.createElement("span");
+                searchedWord.className = "dict-searched-word";
+                searchedWord.id = "dictResWord";
+                searchedWord.textContent = data.word || word;
+                searchedRow.appendChild(searchedLabel);
+                searchedRow.appendChild(searchedWord);
+                searchedRow.appendChild(makeListenButton(
+                    "dictResWord", sourceLang, "Listen to the searched word", true));
+                dictionaryResult.appendChild(searchedRow);
+
+                // Listen to everything
+                const allBtn = document.createElement("button");
+                allBtn.type = "button";
+                allBtn.className = "dict-listen-btn";
+                allBtn.id = "dictListenAllBtn";
+                allBtn.innerHTML = '<i class="bi bi-play-circle-fill"></i> Listen to everything';
+                dictionaryResult.appendChild(allBtn);
+
+                // Meaning
+                if (data.meaning) {
+                    appendSection("Meaning", data.meaning, "dictResMeaning",
+                        targetLang, "Listen to the meaning");
+                }
+
+                // Example
+                if (data.example_sentence) {
+                    appendSection("Example", data.example_sentence, "dictResExample",
+                        sourceLang, "Listen to the example sentence");
+                }
             }
         } catch (error) {
             dictionaryResult.textContent = error.message;

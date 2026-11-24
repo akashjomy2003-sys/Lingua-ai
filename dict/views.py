@@ -1,9 +1,16 @@
 from django.contrib.auth.decorators import login_required
-from django.http import JsonResponse
+import hashlib
+import logging
+
+from django.core.cache import cache
+from django.http import HttpResponse, JsonResponse
 from django.shortcuts import render
 
 from .models import DictionaryLookup
 from .dictionary_service import lookup_word
+from .tts_service import synthesize_speech, SUPPORTED_LANGUAGES
+
+logger = logging.getLogger(__name__)
 
 
 def process_dictionary_lookup(
@@ -269,3 +276,46 @@ def dictionary_api(request):
             },
             status=500
         )
+
+
+@login_required
+def dictionary_tts(request):
+    """Return spoken audio (WAV) for a piece of text in the given language."""
+
+    if request.user.role != "student":
+        return JsonResponse(
+            {"error": "Dictionary is available for students."},
+            status=403
+        )
+
+    text = request.GET.get("text", "").strip()
+    language = request.GET.get("language", "").strip()
+
+    if not text:
+        return JsonResponse({"error": "No text provided."}, status=400)
+
+    if language not in SUPPORTED_LANGUAGES:
+        return JsonResponse({"error": "Unsupported language."}, status=400)
+
+    text = text[:400]
+
+    cache_key = "dicttts2:" + hashlib.sha256(
+        f"{language}|{text}".encode("utf-8")
+    ).hexdigest()
+
+    audio = cache.get(cache_key)
+
+    if audio is None:
+        try:
+            audio = synthesize_speech(text, language)
+        except Exception:
+            logger.exception("Dictionary TTS failed")
+            return JsonResponse(
+                {"error": "Unable to generate audio right now."},
+                status=502
+            )
+        cache.set(cache_key, audio, 60 * 60 * 24)
+
+    response = HttpResponse(audio, content_type="audio/wav")
+    response["Cache-Control"] = "private, max-age=86400"
+    return response

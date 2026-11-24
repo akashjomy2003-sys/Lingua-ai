@@ -556,6 +556,79 @@
                 align-items: flex-start;
             }
         }
+
+        /* ---------- Listen (text-to-speech) buttons ---------- */
+        .listen-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.4rem;
+            border: 1px solid var(--line);
+            background: var(--brand-tint);
+            color: var(--brand);
+            border-radius: 999px;
+            padding: 0.25rem 0.7rem;
+            font-size: 0.85rem;
+            font-weight: 600;
+            line-height: 1.4;
+            cursor: pointer;
+            transition: background 0.15s ease, color 0.15s ease;
+        }
+
+        .listen-btn:hover,
+        .listen-btn:focus-visible {
+            background: var(--brand);
+            color: #fff;
+        }
+
+        .listen-btn.is-playing {
+            background: var(--brand);
+            color: #fff;
+        }
+
+        .listen-btn.listen-icon {
+            width: 2rem;
+            height: 2rem;
+            padding: 0;
+            flex-shrink: 0;
+        }
+
+        .listen-row {
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+        }
+
+        .result-section h3 {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .result-section h3 .listen-btn {
+            margin-left: auto;
+        }
+
+        .listen-all-bar {
+            padding: 0.75rem 1.25rem 0;
+        }
+
+        .searched-word {
+            margin: 0.35rem 0 0.6rem;
+            color: var(--muted);
+            font-size: 0.95rem;
+        }
+
+        .searched-word strong {
+            color: var(--ink);
+        }
+
+        .listen-btn.listen-small {
+            width: 1.7rem;
+            height: 1.7rem;
+            font-size: 0.8rem;
+        }
     </style>
 </head>
 
@@ -804,9 +877,30 @@
                         Dictionary Result
                     </div>
 
-                    <h2 class="result-title">
-                        {{ word }}
-                    </h2>
+                    <div class="listen-row">
+                        <h2 class="result-title mb-0" id="resTranslation">
+                            {{ result.translation }}
+                        </h2>
+                        <button type="button"
+                                class="listen-btn listen-icon"
+                                data-speak-target="resTranslation"
+                                data-lang="{{ target_language }}"
+                                aria-label="Listen to the translation">
+                            <i class="bi bi-volume-up-fill"></i>
+                        </button>
+                    </div>
+
+                    <div class="listen-row searched-word">
+                        <span class="searched-label">Searched word:</span>
+                        <strong id="resultWord">{{ word }}</strong>
+                        <button type="button"
+                                class="listen-btn listen-icon listen-small"
+                                data-speak-target="resultWord"
+                                data-lang="{{ source_language }}"
+                                aria-label="Listen to the searched word">
+                            <i class="bi bi-volume-up-fill"></i>
+                        </button>
+                    </div>
 
                     {% if source_language and target_language %}
 
@@ -822,23 +916,14 @@
                 </div>
 
 
+                <div class="listen-all-bar">
+                    <button type="button" class="listen-btn" id="listenAllBtn">
+                        <i class="bi bi-play-circle-fill"></i>
+                        Listen to everything
+                    </button>
+                </div>
+
                 <div class="result-body">
-
-                    <!-- TRANSLATION -->
-
-                    <div class="result-section">
-
-                        <h3>
-                            <i class="bi bi-translate"></i>
-                            Translation
-                        </h3>
-
-                        <p>
-                            {{ result.translation }}
-                        </p>
-
-                    </div>
-
 
                     <!-- MEANING -->
 
@@ -847,9 +932,15 @@
                         <h3>
                             <i class="bi bi-lightbulb"></i>
                             Meaning
+                            <button type="button" class="listen-btn listen-icon"
+                                    data-speak-target="resMeaning"
+                                    data-lang="{{ target_language }}"
+                                    aria-label="Listen to the meaning">
+                                <i class="bi bi-volume-up-fill"></i>
+                            </button>
                         </h3>
 
-                        <p>
+                        <p id="resMeaning">
                             {{ result.meaning }}
                         </p>
 
@@ -863,9 +954,15 @@
                         <h3>
                             <i class="bi bi-chat-quote"></i>
                             Example Sentence
+                            <button type="button" class="listen-btn listen-icon"
+                                    data-speak-target="resExample"
+                                    data-lang="{{ source_language }}"
+                                    aria-label="Listen to the example sentence">
+                                <i class="bi bi-volume-up-fill"></i>
+                            </button>
                         </h3>
 
-                        <p>
+                        <p id="resExample">
                             {{ result.example_sentence }}
                         </p>
 
@@ -926,9 +1023,15 @@
 
                         <!-- WORD -->
 
-                        <div class="history-word">
+                        <div class="history-word listen-row">
                             <i class="bi bi-bookmark"></i>
-                            {{ item.word }}
+                            <span>{{ item.word }}</span>
+                            <button type="button" class="listen-btn listen-icon"
+                                    data-speak-text="{{ item.word }}"
+                                    data-lang="{{ item.source_language }}"
+                                    aria-label="Listen to {{ item.word }}">
+                                <i class="bi bi-volume-up-fill"></i>
+                            </button>
                         </div>
 
 
@@ -949,8 +1052,14 @@
 
                         {% if item.translation %}
 
-                            <p class="history-translation">
-                                {{ item.translation }}
+                            <p class="history-translation listen-row">
+                                <span>{{ item.translation }}</span>
+                                <button type="button" class="listen-btn listen-icon"
+                                        data-speak-text="{{ item.translation }}"
+                                        data-lang="{{ item.target_language }}"
+                                        aria-label="Listen to the translation">
+                                    <i class="bi bi-volume-up-fill"></i>
+                                </button>
                             </p>
 
                         {% endif %}
@@ -1071,6 +1180,157 @@
             event.preventDefault();
         }
     });
+</script>
+
+<script>
+    /* ------------------------------------------------------------
+       Text-to-speech: every piece of the result (word, translation,
+       meaning, example) is read aloud in its OWN language.
+       Uses the browser's built-in speech engine (no API cost).
+       ------------------------------------------------------------ */
+    (function () {
+        const synth = window.speechSynthesis;
+
+        const LANG_CODES = {
+            "English": "en-US",
+            "French": "fr-FR",
+            "German": "de-DE"
+        };
+
+        let voices = [];
+        let activeButton = null;
+        let queueToken = 0;
+
+        function loadVoices() {
+            voices = synth ? synth.getVoices() : [];
+        }
+
+        if (!synth) {
+            document.querySelectorAll(".listen-btn").forEach(function (b) {
+                b.style.display = "none";
+            });
+            return;
+        }
+
+        loadVoices();
+        synth.addEventListener("voiceschanged", loadVoices);
+
+        function pickVoice(code) {
+            const prefix = code.split("-")[0].toLowerCase();
+            const exact = voices.find(function (v) {
+                return v.lang.replace("_", "-").toLowerCase() === code.toLowerCase();
+            });
+            if (exact) return exact;
+            return voices.find(function (v) {
+                return v.lang.toLowerCase().startsWith(prefix);
+            }) || null;
+        }
+
+        function clearPlaying() {
+            document.querySelectorAll(".listen-btn.is-playing").forEach(function (b) {
+                b.classList.remove("is-playing");
+            });
+            activeButton = null;
+        }
+
+        const TTS_URL = "{% url 'dictionary_tts' %}";
+        const audioCache = {};           // text+language -> blob URL
+        let currentAudio = null;
+
+        function browserFallback(text, languageName, onEnd) {
+            const code = LANG_CODES[languageName] || "en-US";
+            const utter = new SpeechSynthesisUtterance(text);
+            utter.lang = code;
+            const voice = pickVoice(code);
+            if (voice) utter.voice = voice;
+            utter.rate = 0.9;
+            utter.onend = onEnd;
+            utter.onerror = onEnd;
+            synth.speak(utter);
+        }
+
+        /* Natural, correctly pronounced audio from the server (Gemini TTS). */
+        async function speakOne(text, languageName, onEnd) {
+            const key = languageName + "|" + text;
+            try {
+                if (!audioCache[key]) {
+                    const url = TTS_URL
+                        + "?v=2&language=" + encodeURIComponent(languageName)
+                        + "&text=" + encodeURIComponent(text);
+                    const res = await fetch(url, { credentials: "same-origin" });
+                    if (!res.ok) throw new Error("TTS failed: " + res.status);
+                    audioCache[key] = URL.createObjectURL(await res.blob());
+                }
+                const audio = new Audio(audioCache[key]);
+                currentAudio = audio;
+                audio.onended = onEnd;
+                audio.onerror = onEnd;
+                await audio.play();
+            } catch (err) {
+                console.warn("Server audio failed, using browser voice:", err);
+                browserFallback(text, languageName, onEnd);
+            }
+        }
+
+        function stopAll() {
+            queueToken++;
+            synth.cancel();
+            if (currentAudio) {
+                currentAudio.onended = null;
+                currentAudio.pause();
+                currentAudio = null;
+            }
+            clearPlaying();
+        }
+
+        function speakItems(items, button) {
+            const wasActive = (button === activeButton);
+            stopAll();
+            if (wasActive) return;           // second click = stop
+
+            const token = ++queueToken;
+            activeButton = button;
+            button.classList.add("is-playing");
+
+            let index = 0;
+            function next() {
+                if (token !== queueToken) return;
+                if (index >= items.length) {
+                    clearPlaying();
+                    return;
+                }
+                const item = items[index++];
+                speakOne(item.text, item.lang, next);
+            }
+            next();
+        }
+
+        function textFor(btn) {
+            if (btn.dataset.speakText) return btn.dataset.speakText.trim();
+            const el = document.getElementById(btn.dataset.speakTarget);
+            return el ? el.innerText.trim() : "";
+        }
+
+        document.addEventListener("click", function (event) {
+            const btn = event.target.closest(".listen-btn");
+            if (!btn) return;
+
+            if (btn.id === "listenAllBtn") {
+                const items = Array.from(
+                    document.querySelectorAll(".result-card [data-speak-target]")
+                ).map(function (b) {
+                    return { text: textFor(b), lang: b.dataset.lang };
+                }).filter(function (i) { return i.text; });
+                speakItems(items, btn);
+                return;
+            }
+
+            const text = textFor(btn);
+            if (text) speakItems([{ text: text, lang: btn.dataset.lang }], btn);
+        });
+
+        window.addEventListener("beforeunload", function () { synth.cancel(); });
+    })();
 </script>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
